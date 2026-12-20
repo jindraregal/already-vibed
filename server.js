@@ -311,7 +311,8 @@ function readBody(req, max = 32768) {
     req.on('data', c => { n += c.length; if (n > max) { reject(new Error('too large')); req.destroy(); } else chunks.push(c); });
     req.on('end', () => resolve(Buffer.concat(chunks).toString('utf8'))); req.on('error', reject); });
 }
-const tpl = f => fs.readFileSync(path.join(PUB, f), 'utf8').replaceAll('{{BASE}}', BASE);
+const ASSET_V = crypto.createHash('sha1').update(['style.css', 'app.js'].map(f => fs.readFileSync(path.join(PUB, f))).join('')).digest('hex').slice(0, 10);
+const tpl = f => fs.readFileSync(path.join(PUB, f), 'utf8').replaceAll('{{BASE}}', BASE).replaceAll('{{V}}', ASSET_V);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const server = http.createServer(async (req, res) => {
