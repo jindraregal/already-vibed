@@ -1,0 +1,22 @@
+{
+ "1": {
+  "name": "Terminal",
+  "font": "JetBrains+Mono:wght@400;700"
+ },
+ "2": {
+  "name": "Swiss grid",
+  "font": "Archivo:wght@400;800"
+ },
+ "3": {
+  "name": "Editorial serif",
+  "font": "Source+Serif+4:opsz,wght@8..60,400;8..60,700"
+ },
+ "4": {
+  "name": "Blueprint",
+  "font": "IBM+Plex+Sans+Condensed:wght@400;700"
+ },
+ "5": {
+  "name": "Playful",
+  "font": "Nunito:wght@400;800"
+ }
+}
