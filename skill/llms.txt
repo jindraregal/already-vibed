@@ -1,0 +1,6 @@
+# Already Vibed
+> Catalog of vibe-coded projects. Check whether an idea already exists before building it.
+- Search: {{BASE}}/api/search?q=<idea>&format=text
+- Catalog JSON: {{BASE}}/api/projects
+- MCP (streamable HTTP): {{BASE}}/mcp, tools check_before_vibe_coding, get_project
+- Skill: {{BASE}}/skill.md (install: curl -fsSL {{BASE}}/install.sh | sh)

@@ -1,0 +1,15 @@
+{
+  "name": "already-vibed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Don't vibe-code that bullshit again. Catalog, search, API, MCP server and skill.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  }
+}

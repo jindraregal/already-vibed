@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{NAME}} - Already Vibed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Chivo:wght@400;700&family=Sometype+Mono:wght@500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body><div class="strip"><div class="wrap"><a href="/">Already Vibed</a><span>Somebody already built this one.</span></div></div>
+<main><section><div class="wrap"><h2>{{NAME}}</h2><div id="one"></div><p><a href="/">Check another idea</a></p></div></section></main>
+<script id="data" type="application/json">{{JSON}}</script>
+<script>
+const p = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = u => /^https?:\/\//i.test(u || '') ? u : '#';
+document.getElementById('one').innerHTML = '<p class="desc">' + esc(p.description) + '</p><p><a class="name" href="' + esc(safe(p.url)) + '" rel="noopener nofollow">' + esc(p.url) + '</a></p><p class="meta">' +
+ [p.author && 'by ' + esc(p.author), p.country && esc(p.country), p.github_stars && p.github_stars + ' GitHub stars', p.hn_points && p.hn_points + ' HN points', p.users && p.users + ' users'].filter(Boolean).join(' &middot; ') +
+ '<br>' + (p.discussed || []).map(d => 'discussed: <a href="' + esc(safe(d.url)) + '" rel="noopener nofollow">' + esc(d.label) + '</a>').join('<br>') + '</p>';
+</script></body></html>

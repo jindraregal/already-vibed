@@ -1,0 +1,2133 @@
+[
+ {
+  "slug": "draw-a-fish",
+  "name": "Draw a Fish",
+  "url": "https://drawafish.com",
+  "description": "Draw a fish and watch it swim with the others",
+  "author": "hallak",
+  "author_url": "https://news.ycombinator.com/user?id=hallak",
+  "country": null,
+  "stars": null,
+  "hn_points": 935,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-07-29",
+    "url": "https://news.ycombinator.com/item?id=44719222"
+   }
+  ],
+  "tags": [
+   "game"
+  ],
+  "added": "2025-07-29"
+ },
+ {
+  "slug": "browser-mcp",
+  "name": "Browser MCP",
+  "url": "https://browsermcp.io/",
+  "description": "Automate your browser using Cursor, Claude, VS Code",
+  "author": "namuorg",
+  "author_url": "https://news.ycombinator.com/user?id=namuorg",
+  "country": null,
+  "stars": null,
+  "hn_points": 616,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-07",
+    "url": "https://news.ycombinator.com/item?id=43613194"
+   }
+  ],
+  "tags": [
+   "browser"
+  ],
+  "added": "2025-04-07"
+ },
+ {
+  "slug": "trails-book-connections",
+  "name": "Trails (book connections)",
+  "url": "https://trails.pieterma.es/",
+  "description": "I used Claude Code to discover connections between 100 books",
+  "author": "pmaze",
+  "author_url": "https://news.ycombinator.com/user?id=pmaze",
+  "country": null,
+  "stars": null,
+  "hn_points": 524,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-10",
+    "url": "https://news.ycombinator.com/item?id=46567400"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "learning"
+  ],
+  "added": "2026-01-10"
+ },
+ {
+  "slug": "lisagui-web-os",
+  "name": "LisaGUI web OS",
+  "url": "https://alpha.lisagui.com/",
+  "description": "I wrote a \"web OS\" based on the Apple Lisa's UI, with 1-bit graphics",
+  "author": "ayaros",
+  "author_url": "https://news.ycombinator.com/user?id=ayaros",
+  "country": null,
+  "stars": null,
+  "hn_points": 516,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-07-06",
+    "url": "https://news.ycombinator.com/item?id=44482965"
+   }
+  ],
+  "tags": [
+   "browser"
+  ],
+  "added": "2025-07-06"
+ },
+ {
+  "slug": "hackertv",
+  "name": "HackerTV",
+  "url": "https://hackertv.org",
+  "description": "HN's most-recommended Youtube videos as 24/7 TV channels",
+  "author": "dsalzman",
+  "author_url": "https://news.ycombinator.com/user?id=dsalzman",
+  "country": null,
+  "stars": null,
+  "hn_points": 491,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-11-03",
+    "url": "https://news.ycombinator.com/item?id=50346755"
+   }
+  ],
+  "tags": [
+   "media"
+  ],
+  "added": "2026-11-03"
+ },
+ {
+  "slug": "molecheck",
+  "name": "MoleCheck",
+  "url": "https://molecheck.info/",
+  "description": "I'm a dermatologist and I vibe coded a skin cancer learning app",
+  "author": "sungam",
+  "author_url": "https://news.ycombinator.com/user?id=sungam",
+  "country": null,
+  "stars": null,
+  "hn_points": 429,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-09-07",
+    "url": "https://news.ycombinator.com/item?id=45157020"
+   }
+  ],
+  "tags": [
+   "learning"
+  ],
+  "added": "2025-09-07"
+ },
+ {
+  "slug": "scry",
+  "name": "Scry",
+  "url": "https://exopriors.com/scry",
+  "description": "Use Claude Code to Query 600 GB Indexes over Hacker News, ArXiv, etc.",
+  "author": "Xyra",
+  "author_url": "https://news.ycombinator.com/user?id=Xyra",
+  "country": null,
+  "stars": null,
+  "hn_points": 397,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-31",
+    "url": "https://news.ycombinator.com/item?id=46442245"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-12-31"
+ },
+ {
+  "slug": "godogen",
+  "name": "Godogen",
+  "url": "https://github.com/htdt/godogen",
+  "description": "Claude Code skills that build complete Godot games. Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
+  "author": "htdt",
+  "author_url": "https://news.ycombinator.com/user?id=htdt",
+  "country": null,
+  "stars": 7769,
+  "hn_points": 337,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-16",
+    "url": "https://news.ycombinator.com/item?id=47400868"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "game",
+   "skill-pack"
+  ],
+  "added": "2026-03-16"
+ },
+ {
+  "slug": "calquio",
+  "name": "Calquio",
+  "url": "https://calquio.com/finance/compound-interest",
+  "description": "I quit coding years ago. AI brought me back",
+  "author": "ivcatcher",
+  "author_url": "https://news.ycombinator.com/user?id=ivcatcher",
+  "country": null,
+  "stars": null,
+  "hn_points": 314,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-19",
+    "url": "https://news.ycombinator.com/item?id=46673809"
+   }
+  ],
+  "tags": [],
+  "added": "2026-01-19"
+ },
+ {
+  "slug": "omnara",
+  "name": "Omnara",
+  "url": "https://github.com/omnara-ai/omnara",
+  "description": "Run Claude Code from anywhere. The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API.",
+  "author": "kmansm27",
+  "author_url": "https://news.ycombinator.com/user?id=kmansm27",
+  "country": null,
+  "stars": 3503,
+  "hn_points": 310,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-12",
+    "url": "https://news.ycombinator.com/item?id=44878650"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "mobile"
+  ],
+  "added": "2025-08-12"
+ },
+ {
+  "slug": "vibe-coded-bookshelf",
+  "name": "Vibe-coded bookshelf",
+  "url": "https://balajmarius.com/writings/vibe-coding-a-bookshelf-with-claude-code/",
+  "description": "Vibe coding a bookshelf with Claude Code",
+  "author": "balajmarius",
+  "author_url": "https://news.ycombinator.com/user?id=balajmarius",
+  "country": null,
+  "stars": null,
+  "hn_points": 284,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-29",
+    "url": "https://news.ycombinator.com/item?id=46420453"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "learning"
+  ],
+  "added": "2025-12-29"
+ },
+ {
+  "slug": "claude-code-usage-monitor",
+  "name": "Claude Code Usage Monitor",
+  "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+  "description": "real-time tracker to dodge usage cut-offs. Real-time Claude Code usage monitor with predictions and warnings",
+  "author": "Maciej-roboblog",
+  "author_url": "https://news.ycombinator.com/user?id=Maciej-roboblog",
+  "country": null,
+  "stars": 8834,
+  "hn_points": 245,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-06-19",
+    "url": "https://news.ycombinator.com/item?id=44317012"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "usage-tracker"
+  ],
+  "added": "2025-06-19"
+ },
+ {
+  "slug": "conductor",
+  "name": "Conductor",
+  "url": "https://conductor.build/",
+  "description": "a Mac app that lets you run a bunch of Claude Codes at once",
+  "author": "Charlieholtz",
+  "author_url": "https://news.ycombinator.com/user?id=Charlieholtz",
+  "country": null,
+  "stars": null,
+  "hn_points": 228,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-07-17",
+    "url": "https://news.ycombinator.com/item?id=44594584"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager"
+  ],
+  "added": "2025-07-17"
+ },
+ {
+  "slug": "mysti",
+  "name": "Mysti",
+  "url": "https://github.com/DeepMyst/Mysti",
+  "description": "Claude, Codex, and Gemini debate your code, then synthesize. AI coding dream team of agents for VS Code. Claude Code + openai Codex collaborate in brainstorm mode, debate solutions, and synthesize the best approach for your code.",
+  "author": "bahaAbunojaim",
+  "author_url": "https://news.ycombinator.com/user?id=bahaAbunojaim",
+  "country": null,
+  "stars": 1162,
+  "hn_points": 216,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-23",
+    "url": "https://news.ycombinator.com/item?id=46365105"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-12-23"
+ },
+ {
+  "slug": "hallucinating-splines",
+  "name": "Hallucinating Splines",
+  "url": "https://hallucinatingsplines.com",
+  "description": "AI agents play SimCity through a REST API",
+  "author": "aed",
+  "author_url": "https://news.ycombinator.com/user?id=aed",
+  "country": null,
+  "stars": null,
+  "hn_points": 216,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-09",
+    "url": "https://news.ycombinator.com/item?id=46946593"
+   }
+  ],
+  "tags": [
+   "game"
+  ],
+  "added": "2026-02-09"
+ },
+ {
+  "slug": "weave-router",
+  "name": "Weave Router",
+  "url": "https://github.com/workweave/router",
+  "description": "Smart model routing directly in Claude, Codex and Cursor. Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "author": "adchurch",
+  "author_url": "https://news.ycombinator.com/user?id=adchurch",
+  "country": null,
+  "stars": 6525,
+  "hn_points": 216,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-26",
+    "url": "https://news.ycombinator.com/item?id=48688700"
+   }
+  ],
+  "tags": [
+   "usage-tracker"
+  ],
+  "added": "2026-06-26"
+ },
+ {
+  "slug": "ensue",
+  "name": "Ensue",
+  "url": "https://github.com/mutable-state-inc/ensue-skill",
+  "description": "Stop Claude Code from forgetting everything. https://ensue.dev",
+  "author": "austinbaggio",
+  "author_url": "https://news.ycombinator.com/user?id=austinbaggio",
+  "country": null,
+  "stars": 422,
+  "hn_points": 202,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-29",
+    "url": "https://news.ycombinator.com/item?id=46426624"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory"
+  ],
+  "added": "2025-12-29"
+ },
+ {
+  "slug": "foudinge",
+  "name": "Foudinge",
+  "url": "https://theophilecantelob.re/blog/2025/foudinge/",
+  "description": "Knowledge graph of restaurants and chefs, built using LLMs",
+  "author": "theophilec",
+  "author_url": "https://news.ycombinator.com/user?id=theophilec",
+  "country": null,
+  "stars": null,
+  "hn_points": 201,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-03",
+    "url": "https://news.ycombinator.com/item?id=43242818"
+   }
+  ],
+  "tags": [],
+  "added": "2025-03-03"
+ },
+ {
+  "slug": "brightbean-studio",
+  "name": "BrightBean Studio",
+  "url": "https://github.com/brightbeanxyz/brightbean-studio",
+  "description": "I built a social media management tool in 3 weeks with Claude and Codex. Open-source, self-hostable social media management platform. Schedule, publish, and manage content across 10+ platforms from a single dashboard. Free alternative to Buffer, Sendible, and SocialPilot.",
+  "author": "JanSchu",
+  "author_url": "https://news.ycombinator.com/user?id=JanSchu",
+  "country": null,
+  "stars": 2741,
+  "hn_points": 190,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-13",
+    "url": "https://news.ycombinator.com/item?id=47749674"
+   }
+  ],
+  "tags": [],
+  "added": "2026-04-13"
+ },
+ {
+  "slug": "playwright-skill",
+  "name": "Playwright Skill",
+  "url": "https://github.com/lackeyjb/playwright-skill",
+  "description": "Less context than playwright-MCP. General-purpose Playwright automation for coding agents",
+  "author": "syntax-sherlock",
+  "author_url": "https://news.ycombinator.com/user?id=syntax-sherlock",
+  "country": null,
+  "stars": 3377,
+  "hn_points": 189,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-10-20",
+    "url": "https://news.ycombinator.com/item?id=45642911"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "skill-pack"
+  ],
+  "added": "2025-10-20"
+ },
+ {
+  "slug": "anon-kode",
+  "name": "anon-kode",
+  "url": "https://github.com/dnakov/anon-kode",
+  "description": "Fork of Claude-code working with local and other LLM providers",
+  "author": "npace12",
+  "author_url": "https://news.ycombinator.com/user?id=npace12",
+  "country": null,
+  "stars": null,
+  "hn_points": 177,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-04",
+    "url": "https://news.ycombinator.com/item?id=43254351"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-03-04"
+ },
+ {
+  "slug": "airweave",
+  "name": "Airweave",
+  "url": "https://github.com/airweave-ai/airweave",
+  "description": "Let agents search any app. Open-source context retrieval layer for AI agents",
+  "author": "lennertjansen",
+  "author_url": "https://news.ycombinator.com/user?id=lennertjansen",
+  "country": null,
+  "stars": 6541,
+  "hn_points": 176,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-05-12",
+    "url": "https://news.ycombinator.com/item?id=43964201"
+   }
+  ],
+  "tags": [
+   "memory"
+  ],
+  "added": "2025-05-12"
+ },
+ {
+  "slug": "sculptor",
+  "name": "Sculptor",
+  "url": "https://imbue.com/sculptor/",
+  "description": "A UI for Claude Code",
+  "author": "thejash",
+  "author_url": "https://news.ycombinator.com/user?id=thejash",
+  "country": null,
+  "stars": null,
+  "hn_points": 176,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-09-30",
+    "url": "https://news.ycombinator.com/item?id=45427697"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-09-30"
+ },
+ {
+  "slug": "ccpm",
+  "name": "CCPM",
+  "url": "https://github.com/automazeio/ccpm",
+  "description": "Project management system for Claude Code. Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
+  "author": "aroussi",
+  "author_url": "https://news.ycombinator.com/user?id=aroussi",
+  "country": null,
+  "stars": 8518,
+  "hn_points": 175,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-20",
+    "url": "https://news.ycombinator.com/item?id=44960594"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "skill-pack"
+  ],
+  "added": "2025-08-20"
+ },
+ {
+  "slug": "codemcp",
+  "name": "Codemcp",
+  "url": "https://github.com/ezyang/codemcp",
+  "description": "Claude Code for Claude Pro subscribers – ditch API bills. Coding assistant MCP for Claude Desktop",
+  "author": "ezyang",
+  "author_url": "https://news.ycombinator.com/user?id=ezyang",
+  "country": null,
+  "stars": 1606,
+  "hn_points": 172,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-13",
+    "url": "https://news.ycombinator.com/item?id=43356016"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-03-13"
+ },
+ {
+  "slug": "ut",
+  "name": "ut",
+  "url": "https://github.com/ksdme/ut",
+  "description": "Rust based CLI utilities for devs and IT. A Rust based utilty toolbox for developers. Inspired from https://it-tools.tech",
+  "author": "ksdme9",
+  "author_url": "https://news.ycombinator.com/user?id=ksdme9",
+  "country": null,
+  "stars": 1211,
+  "hn_points": 170,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-10-05",
+    "url": "https://news.ycombinator.com/item?id=45483531"
+   }
+  ],
+  "tags": [
+   "terminal"
+  ],
+  "added": "2025-10-05"
+ },
+ {
+  "slug": "continuous-claude",
+  "name": "Continuous Claude",
+  "url": "https://github.com/AnandChowdhary/continuous-claude",
+  "description": "run Claude Code in a loop. 🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
+  "author": "anandchowdhary",
+  "author_url": "https://news.ycombinator.com/user?id=anandchowdhary",
+  "country": null,
+  "stars": 1386,
+  "hn_points": 170,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-11-15",
+    "url": "https://news.ycombinator.com/item?id=45938517"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-11-15"
+ },
+ {
+  "slug": "artifact-keeper",
+  "name": "Artifact Keeper",
+  "url": "https://github.com/artifact-keeper",
+  "description": "Open-Source Artifactory/Nexus Alternative in Rust",
+  "author": "bsgeraci",
+  "author_url": "https://news.ycombinator.com/user?id=bsgeraci",
+  "country": null,
+  "stars": null,
+  "hn_points": 166,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-06",
+    "url": "https://news.ycombinator.com/item?id=46909037"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2026-02-06"
+ },
+ {
+  "slug": "agentapi",
+  "name": "AgentAPI",
+  "url": "https://github.com/coder/agentapi",
+  "description": "HTTP API for Claude Code, Goose, Aider, and Codex. HTTP API for Claude Code, Goose, Aider, Gemini, Amp, and Codex",
+  "author": "hugodutka",
+  "author_url": "https://news.ycombinator.com/user?id=hugodutka",
+  "country": null,
+  "stars": 1494,
+  "hn_points": 163,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-17",
+    "url": "https://news.ycombinator.com/item?id=43719447"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-04-17"
+ },
+ {
+  "slug": "cog",
+  "name": "Cog",
+  "url": "https://lab.puga.com.br/cog/",
+  "description": "A plain-text cognitive architecture for Claude Code",
+  "author": "marciopuga",
+  "author_url": "https://news.ycombinator.com/user?id=marciopuga",
+  "country": null,
+  "stars": null,
+  "hn_points": 157,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-25",
+    "url": "https://news.ycombinator.com/item?id=47524704"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-03-25"
+ },
+ {
+  "slug": "langalpha",
+  "name": "LangAlpha",
+  "url": "https://github.com/ginlix-ai/langalpha",
+  "description": "what if Claude Code was built for Wall Street?. Claude Code for Financial Market",
+  "author": "zc2610",
+  "author_url": "https://news.ycombinator.com/user?id=zc2610",
+  "country": null,
+  "stars": 2423,
+  "hn_points": 148,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-14",
+    "url": "https://news.ycombinator.com/item?id=47766370"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-04-14"
+ },
+ {
+  "slug": "rudel",
+  "name": "Rudel",
+  "url": "https://github.com/obsessiondb/rudel",
+  "description": "Claude Code Session Analytics. Pull the curtains on your agent sessions with the local mac app, Opaline.",
+  "author": "keks0r",
+  "author_url": "https://news.ycombinator.com/user?id=keks0r",
+  "country": null,
+  "stars": 316,
+  "hn_points": 144,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-12",
+    "url": "https://news.ycombinator.com/item?id=47350416"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "usage-tracker"
+  ],
+  "added": "2026-03-12"
+ },
+ {
+  "slug": "cloudrouter",
+  "name": "CloudRouter",
+  "url": "https://cloudrouter.dev/",
+  "description": "Skill that lets Claude Code/Codex spin up VMs and GPUs",
+  "author": "austinwang115",
+  "author_url": "https://news.ycombinator.com/user?id=austinwang115",
+  "country": null,
+  "stars": null,
+  "hn_points": 138,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-13",
+    "url": "https://news.ycombinator.com/item?id=47006393"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "skill-pack"
+  ],
+  "added": "2026-02-13"
+ },
+ {
+  "slug": "recall",
+  "name": "Recall",
+  "url": "https://github.com/raiyanyahya/recall",
+  "description": "Local project memory for Claude Code. Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code , Opencode durable memory — entirely offline.",
+  "author": "mateenah",
+  "author_url": "https://news.ycombinator.com/user?id=mateenah",
+  "country": null,
+  "stars": 777,
+  "hn_points": 138,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-21",
+    "url": "https://news.ycombinator.com/item?id=48622590"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "usage-tracker"
+  ],
+  "added": "2026-06-21"
+ },
+ {
+  "slug": "pyscn",
+  "name": "Pyscn",
+  "url": "https://github.com/ludo-technologies/pyscn",
+  "description": "Python code quality analyzer for vibe coders. Code quality analysis for Python in the age of AI coding.",
+  "author": "d-yoda",
+  "author_url": "https://news.ycombinator.com/user?id=d-yoda",
+  "country": null,
+  "stars": 1129,
+  "hn_points": 136,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-10-05",
+    "url": "https://news.ycombinator.com/item?id=45481298"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2025-10-05"
+ },
+ {
+  "slug": "rowboatx",
+  "name": "RowboatX",
+  "url": "https://github.com/rowboatlabs/rowboat",
+  "description": "open-source Claude Code for everyday automations. Your agent team, in one group chat.",
+  "author": "segmenta",
+  "author_url": "https://news.ycombinator.com/user?id=segmenta",
+  "country": null,
+  "stars": 18391,
+  "hn_points": 131,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-11-18",
+    "url": "https://news.ycombinator.com/item?id=45970338"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-11-18"
+ },
+ {
+  "slug": "nut",
+  "name": "Nut",
+  "url": "https://nut.new",
+  "description": "Time travel debugging AI for more reliable vibe coding",
+  "author": "bhackett",
+  "author_url": "https://news.ycombinator.com/user?id=bhackett",
+  "country": null,
+  "stars": null,
+  "hn_points": 129,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-04",
+    "url": "https://news.ycombinator.com/item?id=43258585"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2025-03-04"
+ },
+ {
+  "slug": "nah",
+  "name": "nah",
+  "url": "https://github.com/manuelschipper/nah/",
+  "description": "A context-aware permission guard for Claude Code. a guard that blocks catastrophic agent actions",
+  "author": "schipperai",
+  "author_url": "https://news.ycombinator.com/user?id=schipperai",
+  "country": null,
+  "stars": 494,
+  "hn_points": 127,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-11",
+    "url": "https://news.ycombinator.com/item?id=47343927"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "security"
+  ],
+  "added": "2026-03-11"
+ },
+ {
+  "slug": "recipe-ninja",
+  "name": "Recipe Ninja",
+  "url": "https://www.recipeninja.ai",
+  "description": "I vibecoded a 35k LoC recipe app",
+  "author": "tomblomfield",
+  "author_url": "https://news.ycombinator.com/user?id=tomblomfield",
+  "country": null,
+  "stars": null,
+  "hn_points": 126,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-02",
+    "url": "https://news.ycombinator.com/item?id=43553031"
+   }
+  ],
+  "tags": [],
+  "added": "2025-04-02"
+ },
+ {
+  "slug": "mycoder",
+  "name": "MyCoder",
+  "url": "https://github.com/drivecore/mycoder",
+  "description": "an open source Claude-Code alternative. Simple to install, powerful command-line based AI agent system for coding.",
+  "author": "bhouston",
+  "author_url": "https://news.ycombinator.com/user?id=bhouston",
+  "country": null,
+  "stars": 567,
+  "hn_points": 125,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-02-25",
+    "url": "https://news.ycombinator.com/item?id=43177117"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-02-25"
+ },
+ {
+  "slug": "zigzag",
+  "name": "Zigzag",
+  "url": "https://github.com/ZigaoWang/zigzag",
+  "description": "a native Mac browser for people leaving Arc. Feels great. Weighs nothing. The lightweight browser for Mac.",
+  "author": "ZigaoWang",
+  "author_url": "https://news.ycombinator.com/user?id=ZigaoWang",
+  "country": null,
+  "stars": 445,
+  "hn_points": 123,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-11-14",
+    "url": "https://news.ycombinator.com/item?id=50496787"
+   }
+  ],
+  "tags": [
+   "browser"
+  ],
+  "added": "2026-11-14"
+ },
+ {
+  "slug": "lecroy-mcp",
+  "name": "LeCroy MCP",
+  "url": "https://lucasgerads.com/blog/lecroy-mcp-spice-demo/",
+  "description": "SPICE simulation → oscilloscope → verification with Claude Code",
+  "author": "_fizz_buzz_",
+  "author_url": "https://news.ycombinator.com/user?id=_fizz_buzz_",
+  "country": null,
+  "stars": null,
+  "hn_points": 121,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-17",
+    "url": "https://news.ycombinator.com/item?id=47801255"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "hardware"
+  ],
+  "added": "2026-04-17"
+ },
+ {
+  "slug": "claudraband",
+  "name": "Claudraband",
+  "url": "https://github.com/halfwhey/claudraband",
+  "description": "Claude Code for the Power User. Claude Code for the Power User",
+  "author": "halfwhey",
+  "author_url": "https://news.ycombinator.com/user?id=halfwhey",
+  "country": null,
+  "stars": 288,
+  "hn_points": 120,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-12",
+    "url": "https://news.ycombinator.com/item?id=47741889"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-04-12"
+ },
+ {
+  "slug": "agent-of-empires",
+  "name": "Agent of Empires",
+  "url": "https://github.com/njbrake/agent-of-empires",
+  "description": "Agent-of-empires: OpenCode and Claude Code session manager. Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
+  "author": "river_otter",
+  "author_url": "https://news.ycombinator.com/user?id=river_otter",
+  "country": null,
+  "stars": 5508,
+  "hn_points": 118,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-12",
+    "url": "https://news.ycombinator.com/item?id=46588905"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "mobile",
+   "terminal"
+  ],
+  "added": "2026-01-12"
+ },
+ {
+  "slug": "codesys",
+  "name": "codesys",
+  "url": "https://github.com/RVCA212/codesys",
+  "description": "Code Claude Code",
+  "author": "sean_",
+  "author_url": "https://news.ycombinator.com/user?id=sean_",
+  "country": null,
+  "stars": 5,
+  "hn_points": 117,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-05-10",
+    "url": "https://news.ycombinator.com/item?id=43946066"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-05-10"
+ },
+ {
+  "slug": "codeburn",
+  "name": "CodeBurn",
+  "url": "https://github.com/AgentSeal/codeburn",
+  "description": "Analyze Claude Code token usage by task. Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+  "author": "agentseal",
+  "author_url": "https://news.ycombinator.com/user?id=agentseal",
+  "country": null,
+  "stars": 12150,
+  "hn_points": 112,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-13",
+    "url": "https://news.ycombinator.com/item?id=47759035"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "usage-tracker"
+  ],
+  "added": "2026-04-13"
+ },
+ {
+  "slug": "space-project-sim",
+  "name": "Space Project Sim",
+  "url": "https://github.com/Kalcode/spaceprojectsim",
+  "description": "A self-running space economy SIM in Rust and Bevy",
+  "author": "kalcode",
+  "author_url": "https://news.ycombinator.com/user?id=kalcode",
+  "country": null,
+  "stars": 202,
+  "hn_points": 110,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-07-21",
+    "url": "https://news.ycombinator.com/item?id=48996187"
+   }
+  ],
+  "tags": [
+   "game"
+  ],
+  "added": "2026-07-21"
+ },
+ {
+  "slug": "async",
+  "name": "Async",
+  "url": "https://github.com/bkdevs/async-server",
+  "description": "Claude code and Linear and GitHub PRs in one opinionated tool. It's like Claude Code + Linear + GitHub PR",
+  "author": "wjsekfghks",
+  "author_url": "https://news.ycombinator.com/user?id=wjsekfghks",
+  "country": null,
+  "stars": 542,
+  "hn_points": 107,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-25",
+    "url": "https://news.ycombinator.com/item?id=45013572"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "dev-tool"
+  ],
+  "added": "2025-08-25"
+ },
+ {
+  "slug": "claude-replay",
+  "name": "Claude-replay",
+  "url": "https://github.com/es617/claude-replay",
+  "description": "A video-like player for Claude Code sessions. Convert AI coding agent sessions (Claude Code, Cursor, Codex, Gemini, OpenCode, Kimi Code, Hermes) into self-contained, embeddable HTML  replays",
+  "author": "es617",
+  "author_url": "https://news.ycombinator.com/user?id=es617",
+  "country": null,
+  "stars": 863,
+  "hn_points": 105,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-06",
+    "url": "https://news.ycombinator.com/item?id=47276604"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-03-06"
+ },
+ {
+  "slug": "boxes-dev",
+  "name": "Boxes.dev",
+  "url": "https://boxes.dev",
+  "description": "Boxes.dev: ditch localhost; run Claude Code and Codex in the cloud",
+  "author": "nab",
+  "author_url": "https://news.ycombinator.com/user?id=nab",
+  "country": null,
+  "stars": null,
+  "hn_points": 105,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-04",
+    "url": "https://news.ycombinator.com/item?id=48399358"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-06-04"
+ },
+ {
+  "slug": "chartdb-cloud",
+  "name": "ChartDB Cloud",
+  "url": "https://app.chartdb.io",
+  "description": "Visualize and Share Database Diagrams",
+  "author": "Jonathanfishner",
+  "author_url": "https://news.ycombinator.com/user?id=Jonathanfishner",
+  "country": null,
+  "stars": null,
+  "hn_points": 101,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-21",
+    "url": "https://news.ycombinator.com/item?id=44972238"
+   }
+  ],
+  "tags": [],
+  "added": "2025-08-21"
+ },
+ {
+  "slug": "porterminal",
+  "name": "Porterminal",
+  "url": "https://github.com/lyehe/porterminal",
+  "description": "scan a QR, get a terminal in your phone. Quick n' dirty web/mcp terminal tunneling your phone & pc ",
+  "author": "yxl448",
+  "author_url": "https://news.ycombinator.com/user?id=yxl448",
+  "country": null,
+  "stars": 297,
+  "hn_points": 101,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-03",
+    "url": "https://news.ycombinator.com/item?id=46472772"
+   }
+  ],
+  "tags": [
+   "mobile",
+   "terminal"
+  ],
+  "added": "2026-01-03"
+ },
+ {
+  "slug": "memex",
+  "name": "Memex",
+  "url": "https://memex.tech",
+  "description": "Memex is a Claude Code alternative built on Rust+Tauri for vibe coding",
+  "author": "davidvgilmore",
+  "author_url": "https://news.ycombinator.com/user?id=davidvgilmore",
+  "country": null,
+  "stars": null,
+  "hn_points": 86,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-29",
+    "url": "https://news.ycombinator.com/item?id=43831993"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2025-04-29"
+ },
+ {
+  "slug": "sheet-ninja",
+  "name": "Sheet Ninja",
+  "url": "https://sheetninja.io",
+  "description": "Google Sheets as a CRUD Back End for Vibe Coders",
+  "author": "sxa001",
+  "author_url": "https://news.ycombinator.com/user?id=sxa001",
+  "country": null,
+  "stars": null,
+  "hn_points": 85,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-29",
+    "url": "https://news.ycombinator.com/item?id=47562288"
+   }
+  ],
+  "tags": [],
+  "added": "2026-03-29"
+ },
+ {
+  "slug": "adamsreview",
+  "name": "adamsreview",
+  "url": "https://github.com/adamjgmiller/adamsreview",
+  "description": "better multi-agent PR reviews for Claude Code. Multi-lens code review pipeline for Claude Code: deep review (Claude or Codex), auto-fix loop, interactive walkthrough, external-finding injection.",
+  "author": "adamthegoalie",
+  "author_url": "https://news.ycombinator.com/user?id=adamthegoalie",
+  "country": null,
+  "stars": 244,
+  "hn_points": 85,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-05-11",
+    "url": "https://news.ycombinator.com/item?id=48090276"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "dev-tool"
+  ],
+  "added": "2026-05-11"
+ },
+ {
+  "slug": "klad",
+  "name": "Klad",
+  "url": "https://github.com/klad-app/klad",
+  "description": "a paint app your coding agent can drive (source-available). A drawing app built for agent/human collaboration",
+  "author": "ambewas",
+  "author_url": "https://news.ycombinator.com/user?id=ambewas",
+  "country": null,
+  "stars": 382,
+  "hn_points": 85,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-11-11",
+    "url": "https://news.ycombinator.com/item?id=50454951"
+   }
+  ],
+  "tags": [
+   "media"
+  ],
+  "added": "2026-11-11"
+ },
+ {
+  "slug": "web-eval-agent",
+  "name": "Web-eval-agent",
+  "url": "https://github.com/Operative-Sh/web-eval-agent",
+  "description": "Let the coding agent debug itself. An MCP server that autonomously evaluates web applications. ",
+  "author": "neversettles",
+  "author_url": "https://news.ycombinator.com/user?id=neversettles",
+  "country": null,
+  "stars": 1230,
+  "hn_points": 84,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-28",
+    "url": "https://news.ycombinator.com/item?id=43822659"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2025-04-28"
+ },
+ {
+  "slug": "context-mode",
+  "name": "Context Mode",
+  "url": "https://github.com/mksglu/claude-context-mode",
+  "description": "315 KB of MCP output becomes 5.4 KB in Claude Code",
+  "author": "mksglu",
+  "author_url": "https://news.ycombinator.com/user?id=mksglu",
+  "country": null,
+  "stars": 43136,
+  "hn_points": 84,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-25",
+    "url": "https://news.ycombinator.com/item?id=47148025"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory"
+  ],
+  "added": "2026-02-25"
+ },
+ {
+  "slug": "horizon",
+  "name": "Horizon",
+  "url": "https://github.com/peters/horizon",
+  "description": "GPU-accelerated infinite-canvas terminal in Rust. GPU-accelerated terminal board that puts all your sessions on an infinite canvas",
+  "author": "petersunde",
+  "author_url": "https://news.ycombinator.com/user?id=petersunde",
+  "country": null,
+  "stars": 738,
+  "hn_points": 84,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-17",
+    "url": "https://news.ycombinator.com/item?id=47416227"
+   }
+  ],
+  "tags": [
+   "terminal"
+  ],
+  "added": "2026-03-17"
+ },
+ {
+  "slug": "agents-observe",
+  "name": "Agents Observe",
+  "url": "https://github.com/simple10/agents-observe",
+  "description": "Real-time dashboard for Claude Code agent teams. Real-time observability of claude code sessions & multi-agents.",
+  "author": "simple10",
+  "author_url": "https://news.ycombinator.com/user?id=simple10",
+  "country": null,
+  "stars": 748,
+  "hn_points": 77,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-01",
+    "url": "https://news.ycombinator.com/item?id=47602986"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager"
+  ],
+  "added": "2026-04-01"
+ },
+ {
+  "slug": "25-walmart-phone-static-site",
+  "name": "$25 Walmart phone static site",
+  "url": "https://stetsonblake.com/%2425+Walmart+Phone+for+Hackers",
+  "description": "Vibe Coding a static site on a $25 Walmart Phone",
+  "author": "stets",
+  "author_url": "https://news.ycombinator.com/user?id=stets",
+  "country": null,
+  "stars": null,
+  "hn_points": 76,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-03",
+    "url": "https://news.ycombinator.com/item?id=46480677"
+   }
+  ],
+  "tags": [
+   "mobile"
+  ],
+  "added": "2026-01-03"
+ },
+ {
+  "slug": "chess-post-mortem-skills",
+  "name": "Chess post-mortem skills",
+  "url": "https://github.com/brumar/chess-postmortem-skills",
+  "description": "A Claude Code skill to analyze your chess games. Claude Code skills for chess post-mortems: Stockfish-backed annotated PGN, HTML viewer, narrated video",
+  "author": "brumar",
+  "author_url": "https://news.ycombinator.com/user?id=brumar",
+  "country": null,
+  "stars": 81,
+  "hn_points": 76,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-09-26",
+    "url": "https://news.ycombinator.com/item?id=49857528"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "game",
+   "skill-pack"
+  ],
+  "added": "2026-09-26"
+ },
+ {
+  "slug": "fle-v0-3",
+  "name": "FLE v0.3",
+  "url": "https://jackhopkins.github.io/factorio-learning-environment/versions/0.3.0.html",
+  "description": "Claude Code Plays Factorio",
+  "author": "noddybear",
+  "author_url": "https://news.ycombinator.com/user?id=noddybear",
+  "country": null,
+  "stars": null,
+  "hn_points": 75,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-10-03",
+    "url": "https://news.ycombinator.com/item?id=45466865"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "game"
+  ],
+  "added": "2025-10-03"
+ },
+ {
+  "slug": "1code",
+  "name": "1Code",
+  "url": "https://github.com/21st-dev/1code",
+  "description": "Open-source Cursor-like UI for Claude Code. Orchestration layer for coding agents (Claude Code, Codex)",
+  "author": "Bunas",
+  "author_url": "https://news.ycombinator.com/user?id=Bunas",
+  "country": null,
+  "stars": 5549,
+  "hn_points": 75,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-15",
+    "url": "https://news.ycombinator.com/item?id=46637723"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-01-15"
+ },
+ {
+  "slug": "ctx",
+  "name": "Ctx",
+  "url": "https://github.com/dchu917/ctx",
+  "description": "a /resume that works across Claude Code and Codex. Local context manager for Claude Code and Codex with workstreams, transcript binding, and branching.",
+  "author": "dchu17",
+  "author_url": "https://news.ycombinator.com/user?id=dchu17",
+  "country": null,
+  "stars": 128,
+  "hn_points": 72,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-04-20",
+    "url": "https://news.ycombinator.com/item?id=47836740"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "media"
+  ],
+  "added": "2026-04-20"
+ },
+ {
+  "slug": "vibescaffold",
+  "name": "VibeScaffold",
+  "url": "https://vibescaffold.dev/",
+  "description": "I built a wizard to turn ideas into AI coding agent-ready specs",
+  "author": "straydusk",
+  "author_url": "https://news.ycombinator.com/user?id=straydusk",
+  "country": null,
+  "stars": null,
+  "hn_points": 71,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-11-22",
+    "url": "https://news.ycombinator.com/item?id=46018229"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2025-11-22"
+ },
+ {
+  "slug": "claude-devtools",
+  "name": "claude-devtools",
+  "url": "https://github.com/matt1398/claude-devtools",
+  "description": "I built a tool to un-dumb Claude Code's CLI output (Local Log Viewer). The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source.",
+  "author": "matt1398",
+  "author_url": "https://news.ycombinator.com/user?id=matt1398",
+  "country": null,
+  "stars": 4091,
+  "hn_points": 69,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-13",
+    "url": "https://news.ycombinator.com/item?id=47004712"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "usage-tracker",
+   "terminal",
+   "dev-tool"
+  ],
+  "added": "2026-02-13"
+ },
+ {
+  "slug": "command-center",
+  "name": "Command Center",
+  "url": "https://www.cc.dev/",
+  "description": "the AI coding env for people who care about quality",
+  "author": "Darmani",
+  "author_url": "https://news.ycombinator.com/user?id=Darmani",
+  "country": null,
+  "stars": null,
+  "hn_points": 69,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-08",
+    "url": "https://news.ycombinator.com/item?id=48453002"
+   }
+  ],
+  "tags": [],
+  "added": "2026-06-08"
+ },
+ {
+  "slug": "claude-quota",
+  "name": "claude-quota",
+  "url": "https://github.com/grzegorz-raczek-unit8/claude-quota",
+  "description": "macOS menu bar gauges for your Claude Code quota. Menu bar gauges for Claude Code quota (SwiftBar plugin)",
+  "author": "grzracz",
+  "author_url": "https://news.ycombinator.com/user?id=grzracz",
+  "country": null,
+  "stars": 73,
+  "hn_points": 69,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-10",
+    "url": "https://news.ycombinator.com/item?id=48473845"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "usage-tracker",
+   "skill-pack"
+  ],
+  "added": "2026-06-10"
+ },
+ {
+  "slug": "total-recall",
+  "name": "Total Recall",
+  "url": "https://github.com/davegoldblatt/total-recall",
+  "description": "write-gated memory for Claude Code. Persistent memory plugin for Claude Code. Tiered memory system with write gates, correction propagation, and slash commands.",
+  "author": "davegoldblatt",
+  "author_url": "https://news.ycombinator.com/user?id=davegoldblatt",
+  "country": null,
+  "stars": 202,
+  "hn_points": 67,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-05",
+    "url": "https://news.ycombinator.com/item?id=46907183"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "skill-pack"
+  ],
+  "added": "2026-02-05"
+ },
+ {
+  "slug": "claude-sh",
+  "name": "claude-sh",
+  "url": "https://github.com/jdcodes1/claude-sh",
+  "description": "Claude Code rewritten as a bash script. Claude Code rewritten as a bash script. ~1500 lines, zero npm packages. Just curl + jq.",
+  "author": "rpst",
+  "author_url": "https://news.ycombinator.com/user?id=rpst",
+  "country": null,
+  "stars": 109,
+  "hn_points": 62,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-31",
+    "url": "https://news.ycombinator.com/item?id=47594804"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "terminal"
+  ],
+  "added": "2026-03-31"
+ },
+ {
+  "slug": "claude-code-safety-net",
+  "name": "Claude Code Safety Net",
+  "url": "https://github.com/kenryu42/claude-code-safety-net",
+  "description": "A Claude Code plugin that catch destructive Git and filesystem commands",
+  "author": "kenryu",
+  "author_url": "https://news.ycombinator.com/user?id=kenryu",
+  "country": null,
+  "stars": 2262,
+  "hn_points": 61,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-26",
+    "url": "https://news.ycombinator.com/item?id=46388882"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "security",
+   "skill-pack"
+  ],
+  "added": "2025-12-26"
+ },
+ {
+  "slug": "synapscad",
+  "name": "SynapsCAD",
+  "url": "https://github.com/ierror/synaps-cad",
+  "description": "Vibe Code your 3D Models. The AI-powered 3D CAD IDE — edit code, visualize in 3D, and reshape your designs with natural language.",
+  "author": "burrnii",
+  "author_url": "https://news.ycombinator.com/user?id=burrnii",
+  "country": null,
+  "stars": 386,
+  "hn_points": 61,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-27",
+    "url": "https://news.ycombinator.com/item?id=47183039"
+   }
+  ],
+  "tags": [
+   "app-builder",
+   "media"
+  ],
+  "added": "2026-02-27"
+ },
+ {
+  "slug": "prism-harmony",
+  "name": "Prism Harmony",
+  "url": "https://prismharmony.com/chat",
+  "description": "I built an LLM chat app because we shouldn't need 10 AI subscriptions",
+  "author": "maniknt28",
+  "author_url": "https://news.ycombinator.com/user?id=maniknt28",
+  "country": null,
+  "stars": null,
+  "hn_points": 58,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-07-13",
+    "url": "https://news.ycombinator.com/item?id=44549209"
+   }
+  ],
+  "tags": [],
+  "added": "2025-07-13"
+ },
+ {
+  "slug": "family-chess",
+  "name": "Family Chess",
+  "url": "https://github.com/kelvinq/family-chess",
+  "description": "Family Chess: Play across firewalls and Internet cultures. 100% standalone with no external dependancies real time multiplayer chess game. Suitable for deployment in restrictive environments are where players are within/outside the GFW.",
+  "author": "kelvinquee",
+  "author_url": "https://news.ycombinator.com/user?id=kelvinquee",
+  "country": null,
+  "stars": 94,
+  "hn_points": 58,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-09-26",
+    "url": "https://news.ycombinator.com/item?id=45392053"
+   }
+  ],
+  "tags": [
+   "game",
+   "security"
+  ],
+  "added": "2025-09-26"
+ },
+ {
+  "slug": "frostbyte",
+  "name": "Frostbyte",
+  "url": "https://getfrostbyte.dev/?via=hn",
+  "description": "A lightweight Linear alternative for you and Claude Code",
+  "author": "Skyfall106",
+  "author_url": "https://news.ycombinator.com/user?id=Skyfall106",
+  "country": null,
+  "stars": null,
+  "hn_points": 58,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-12-07",
+    "url": "https://news.ycombinator.com/item?id=50802246"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "dev-tool"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "slug": "waiting-music-plugin",
+  "name": "Waiting music plugin",
+  "url": "https://github.com/Sevii/agent-marketplace/blob/main/plugins/elevator-music/README.md",
+  "description": "Claude Code Plugin to play music when waiting on user input. Plugin Marketplace for Claude Code",
+  "author": "Sevii",
+  "author_url": "https://news.ycombinator.com/user?id=Sevii",
+  "country": null,
+  "stars": 18,
+  "hn_points": 56,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-12-20",
+    "url": "https://news.ycombinator.com/item?id=46337118"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "skill-pack",
+   "media"
+  ],
+  "added": "2025-12-20"
+ },
+ {
+  "slug": "claude-account",
+  "name": "Claude-account",
+  "url": "https://github.com/hamzarehmandeveloper/claude-account",
+  "description": "switch Claude Code accounts without logging in again. Switch between isolated Claude Code accounts on Linux and macOS without logging in again.",
+  "author": "hamza_rehman",
+  "author_url": "https://news.ycombinator.com/user?id=hamza_rehman",
+  "country": null,
+  "stars": 84,
+  "hn_points": 54,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-07-30",
+    "url": "https://news.ycombinator.com/item?id=49111019"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-07-30"
+ },
+ {
+  "slug": "lean-collab",
+  "name": "lean-collab",
+  "url": "https://github.com/mutable-state-inc/lean-collab",
+  "description": "20+ Claude Code agents coordinating on real work (open source)",
+  "author": "austinbaggio",
+  "author_url": "https://news.ycombinator.com/user?id=austinbaggio",
+  "country": null,
+  "stars": 72,
+  "hn_points": 53,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-12",
+    "url": "https://news.ycombinator.com/item?id=46990733"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager"
+  ],
+  "added": "2026-02-12"
+ },
+ {
+  "slug": "feudle",
+  "name": "Feudle",
+  "url": "https://feudlegame.com",
+  "description": "A daily puzzle game built with AI",
+  "author": "papaolivia92",
+  "author_url": "https://news.ycombinator.com/user?id=papaolivia92",
+  "country": null,
+  "stars": null,
+  "hn_points": 52,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-25",
+    "url": "https://news.ycombinator.com/item?id=43471939"
+   }
+  ],
+  "tags": [
+   "game"
+  ],
+  "added": "2025-03-25"
+ },
+ {
+  "slug": "claudoro",
+  "name": "Claudoro",
+  "url": "https://github.com/emson/claudoro",
+  "description": "Pomodoro timer embedded in the Claude Code statusline. Claudoro: Feature rich Pomodoro timer embedded into Claude Code",
+  "author": "emson",
+  "author_url": "https://news.ycombinator.com/user?id=emson",
+  "country": null,
+  "stars": 48,
+  "hn_points": 50,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-07-01",
+    "url": "https://news.ycombinator.com/item?id=48745590"
+   }
+  ],
+  "tags": [
+   "claude-code"
+  ],
+  "added": "2026-07-01"
+ },
+ {
+  "slug": "oto-dock",
+  "name": "Oto Dock",
+  "url": "https://github.com/OtoDock/oto-dock",
+  "description": "Claude Code and Codex agents in departments. The self-hosted platform for your company's AI agents. Your team builds them on Claude Code, Codex or local models, and they work in chats, on schedules, on the phone and on your own machines.",
+  "author": "dimitrismrtzs",
+  "author_url": "https://news.ycombinator.com/user?id=dimitrismrtzs",
+  "country": null,
+  "stars": 209,
+  "hn_points": 50,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-09-09",
+    "url": "https://news.ycombinator.com/item?id=49630606"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "mobile"
+  ],
+  "added": "2026-09-09"
+ },
+ {
+  "slug": "relentlessly",
+  "name": "Relentlessly",
+  "url": "https://relentlessly.no/",
+  "description": "a community for collaborating on sideprojects",
+  "author": "0dKD",
+  "author_url": "https://news.ycombinator.com/user?id=0dKD",
+  "country": null,
+  "stars": null,
+  "hn_points": 48,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-07-02",
+    "url": "https://news.ycombinator.com/item?id=44447233"
+   }
+  ],
+  "tags": [],
+  "added": "2025-07-02"
+ },
+ {
+  "slug": "outworked",
+  "name": "Outworked",
+  "url": "https://github.com/outworked/outworked/releases/tag/v0.3.0",
+  "description": "Open-Source Animal Crossing–Style UI for Claude Code Agents. Outworked - Cozy Office for Claude Code",
+  "author": "ZeidJ",
+  "author_url": "https://news.ycombinator.com/user?id=ZeidJ",
+  "country": null,
+  "stars": 395,
+  "hn_points": 48,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-03-27",
+    "url": "https://news.ycombinator.com/item?id=47545642"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "game"
+  ],
+  "added": "2026-03-27"
+ },
+ {
+  "slug": "avid",
+  "name": "Avid",
+  "url": "https://www.getavid.dev",
+  "description": "We built Lovable for Mobile Apps (uses Flutter)",
+  "author": "wcynthia",
+  "author_url": "https://news.ycombinator.com/user?id=wcynthia",
+  "country": null,
+  "stars": null,
+  "hn_points": 46,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-03-12",
+    "url": "https://news.ycombinator.com/item?id=43342101"
+   }
+  ],
+  "tags": [
+   "mobile",
+   "app-builder"
+  ],
+  "added": "2025-03-12"
+ },
+ {
+  "slug": "stagewise",
+  "name": "Stagewise",
+  "url": "https://github.com/stagewise-io/stagewise",
+  "description": "Front end coding agent for existing codebases. The Open Source Agentic IDE. Create and orchestrate coding agents, show app previews and run git workflows. Use your favorite models across all providers.",
+  "author": "juliangoetze",
+  "author_url": "https://news.ycombinator.com/user?id=juliangoetze",
+  "country": null,
+  "stars": 6840,
+  "hn_points": 46,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-05",
+    "url": "https://news.ycombinator.com/item?id=44798553"
+   }
+  ],
+  "tags": [
+   "dev-tool"
+  ],
+  "added": "2025-08-05"
+ },
+ {
+  "slug": "plutonic",
+  "name": "Plutonic",
+  "url": "https://plutonic.dev",
+  "description": "I built Lovable for text bots and mini apps",
+  "author": "piotmni",
+  "author_url": "https://news.ycombinator.com/user?id=piotmni",
+  "country": null,
+  "stars": null,
+  "hn_points": 45,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-04-24",
+    "url": "https://news.ycombinator.com/item?id=43780918"
+   }
+  ],
+  "tags": [
+   "app-builder"
+  ],
+  "added": "2025-04-24"
+ },
+ {
+  "slug": "mission-control",
+  "name": "Mission Control",
+  "url": "https://github.com/MeisnerDan/mission-control",
+  "description": "Open-source task management for AI agents. Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents.",
+  "author": "meisnerd",
+  "author_url": "https://news.ycombinator.com/user?id=meisnerd",
+  "country": null,
+  "stars": 982,
+  "hn_points": 45,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-26",
+    "url": "https://news.ycombinator.com/item?id=47165602"
+   }
+  ],
+  "tags": [
+   "agent-manager"
+  ],
+  "added": "2026-02-26"
+ },
+ {
+  "slug": "interactive-explainers",
+  "name": "Interactive explainers",
+  "url": "https://paraschopra.github.io/explainers/",
+  "description": "Beautiful interactive explainers generated with Claude Code",
+  "author": "paraschopra",
+  "author_url": "https://news.ycombinator.com/user?id=paraschopra",
+  "country": null,
+  "stars": null,
+  "hn_points": 43,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-18",
+    "url": "https://news.ycombinator.com/item?id=47058080"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "learning"
+  ],
+  "added": "2026-02-18"
+ },
+ {
+  "slug": "ekselio",
+  "name": "Ekselio",
+  "url": "https://www.gptbeyond.com/try?home=1",
+  "description": "Loveable for finance workflows (local first)",
+  "author": "kdautaj",
+  "author_url": "https://news.ycombinator.com/user?id=kdautaj",
+  "country": null,
+  "stars": null,
+  "hn_points": 43,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-09-25",
+    "url": "https://news.ycombinator.com/item?id=49849986"
+   }
+  ],
+  "tags": [],
+  "added": "2026-09-25"
+ },
+ {
+  "slug": "claude-code-merge-queue",
+  "name": "Claude Code merge queue",
+  "url": "https://github.com/funador/claude-code-merge-queue",
+  "description": "A local merge queue for parallel Claude Code agents. Local merge queue for parallel Claude Code agents",
+  "author": "funador",
+  "author_url": "https://news.ycombinator.com/user?id=funador",
+  "country": null,
+  "stars": 132,
+  "hn_points": 42,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-07-30",
+    "url": "https://news.ycombinator.com/item?id=49104747"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager"
+  ],
+  "added": "2026-07-30"
+ },
+ {
+  "slug": "destiny",
+  "name": "Destiny",
+  "url": "https://github.com/xodn348/destiny",
+  "description": "Claude Code's fortune Teller skill. Daily fortune-telling plugin for Claude Code.",
+  "author": "xodn348",
+  "author_url": "https://news.ycombinator.com/user?id=xodn348",
+  "country": null,
+  "stars": 68,
+  "hn_points": 41,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-05-01",
+    "url": "https://news.ycombinator.com/item?id=47979438"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "skill-pack"
+  ],
+  "added": "2026-05-01"
+ },
+ {
+  "slug": "california-budget",
+  "name": "California Budget",
+  "url": "https://california-budget.com",
+  "description": "Interactive California Budget (By Claude Code)",
+  "author": "sberens",
+  "author_url": "https://news.ycombinator.com/user?id=sberens",
+  "country": null,
+  "stars": null,
+  "hn_points": 39,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-02-04",
+    "url": "https://news.ycombinator.com/item?id=46891290"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "learning"
+  ],
+  "added": "2026-02-04"
+ },
+ {
+  "slug": "pulse",
+  "name": "Pulse",
+  "url": "https://github.com/nikitadoudikov/claude-pulse",
+  "description": "Dashboard for Claude Code, approve tool calls from your phone. Local, zero-dependency dashboard for Claude Code: live token usage and context, lost-session recovery, full-text search, and approve tool calls from your phone.",
+  "author": "nikitadvd",
+  "author_url": "https://news.ycombinator.com/user?id=nikitadvd",
+  "country": null,
+  "stars": 246,
+  "hn_points": 39,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-06-20",
+    "url": "https://news.ycombinator.com/item?id=48612844"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "usage-tracker",
+   "mobile"
+  ],
+  "added": "2026-06-20"
+ },
+ {
+  "slug": "graft",
+  "name": "Graft",
+  "url": "https://github.com/NanoNets/Graft",
+  "description": "Claude Code hooks that cut grep tokens by 42%. One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+  "author": "shrishdwi",
+  "author_url": "https://news.ycombinator.com/user?id=shrishdwi",
+  "country": null,
+  "stars": 11850,
+  "hn_points": 39,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-08-14",
+    "url": "https://news.ycombinator.com/item?id=49299985"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "memory",
+   "usage-tracker",
+   "skill-pack"
+  ],
+  "added": "2026-08-14"
+ },
+ {
+  "slug": "claudable",
+  "name": "Claudable",
+  "url": "https://github.com/opactorai/Claudable",
+  "description": "OpenSource Lovable that runs locally with Claude Code. Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+  "author": "aaronSong",
+  "author_url": "https://news.ycombinator.com/user?id=aaronSong",
+  "country": null,
+  "stars": 4065,
+  "hn_points": 38,
+  "discussed": [
+   {
+    "label": "Show HN, 2025-08-21",
+    "url": "https://news.ycombinator.com/item?id=44972255"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "app-builder",
+   "terminal",
+   "dev-tool"
+  ],
+  "added": "2025-08-21"
+ },
+ {
+  "slug": "nori-cli",
+  "name": "Nori CLI",
+  "url": "https://github.com/tilework-tech/nori-cli",
+  "description": "a better interface for Claude Code (no flicker). A simple CLI for working with any agent",
+  "author": "csressel",
+  "author_url": "https://news.ycombinator.com/user?id=csressel",
+  "country": null,
+  "stars": 200,
+  "hn_points": 37,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-01-14",
+    "url": "https://news.ycombinator.com/item?id=46616562"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "terminal"
+  ],
+  "added": "2026-01-14"
+ },
+ {
+  "slug": "abralo",
+  "name": "Abralo",
+  "url": "https://abralo.com/",
+  "description": "Free, easy way to run several Claude Code agents in one window",
+  "author": "cwbuilds",
+  "author_url": "https://news.ycombinator.com/user?id=cwbuilds",
+  "country": null,
+  "stars": null,
+  "hn_points": 37,
+  "discussed": [
+   {
+    "label": "Show HN, 2026-07-08",
+    "url": "https://news.ycombinator.com/item?id=48832797"
+   }
+  ],
+  "tags": [
+   "claude-code",
+   "agent-manager"
+  ],
+  "added": "2026-07-08"
+ },
+ {
+  "slug": "fly-pieter-com",
+  "name": "fly.pieter.com",
+  "url": "https://fly.pieter.com",
+  "description": "Browser multiplayer flight simulator, built by prompting AI and shared on X in 2025. One of the best-known vibe-coded games.",
+  "author": "levelsio",
+  "author_url": "https://x.com/levelsio",
+  "country": "NL",
+  "stars": null,
+  "hn_points": null,
+  "discussed": [
+   {
+    "label": "X, @levelsio, 2025-02",
+    "url": "https://x.com/levelsio"
+   }
+  ],
+  "tags": [
+   "game",
+   "browser"
+  ],
+  "added": "2025-02-22"
+ }
+]

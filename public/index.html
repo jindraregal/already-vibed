@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Already Vibed: don't vibe-code that bullshit again</title>
+<meta name="description" content="Before you vibe-code it, check who already did. A catalog of vibe-coded projects with search, a public API, an MCP server and a one-line skill for Claude Code.">
+<meta property="og:title" content="Already Vibed"><meta property="og:description" content="Don't vibe-code that bullshit again. Check who already built it.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Chivo:wght@400;700&family=Sometype+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="strip"><div class="wrap"><span>December edition. Half the internet is vibe-coding over the holidays.</span><span>Search first. Spend the credits on presents.</span></div></div>
+<div class="banner" id="banner" hidden><div class="wrap"></div></div>
+<header><div class="wrap">
+  <div><h1 class="mark">Already<br><span>Vibed</span></h1><p class="tag">Don't vibe-code that bullshit again.</p></div>
+  <nav aria-label="Sections"><span class="count" id="total">99</span><span>things somebody already built</span>
+    <a href="#catalog-h">Catalog</a><a href="#skill">Skill, MCP and API</a><a href="#add">Add a project</a></nav>
+</div></header>
+<main>
+<div class="console" id="check"><div class="wrap">
+  <form id="askForm" role="search"><label for="q">What are you about to vibe-code?</label>
+    <div class="ask"><input id="q" name="q" autocomplete="off" placeholder="a dashboard for my Claude Code token usage" required><button type="submit">Check</button></div></form>
+  <div class="chips" aria-label="Popular ideas"><button type="button">memory for Claude Code</button><button type="button">run several coding agents at once</button><button type="button">token usage monitor</button><button type="button">Claude Code on my phone</button><button type="button">open-source Lovable</button><button type="button">multiplayer browser game</button></div>
+  <div class="verdict" id="verdict" hidden aria-live="polite">
+    <div class="big"><span id="cnt">0</span><small id="cntlbl">already exist</small></div>
+    <div><p class="roast" id="roast"></p><p class="next"><b>Do this instead</b><span id="nextTxt"></span></p></div>
+  </div>
+  <div class="results" id="res"></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2 id="catalog-h">The catalog</h2>
+  <p class="sub">Projects people publicly showed off as vibe-coded or built with coding agents, ranked by traction. Numbers come from GitHub and Hacker News at the time of listing. Authors are shown by their public profile name.</p>
+  <div class="filters" id="filters" aria-label="Filter by topic"></div>
+  <div id="catalog"><p class="empty">Loading the catalog...</p></div>
+</div></section>
+
+<section id="skill"><div class="wrap">
+  <h2>Check before you build</h2>
+  <p class="sub">Let your agent do the checking. The skill asks this catalog before you start a new project, shows who already built it, roasts you briefly and suggests a better next step.</p>
+  <div class="grid2">
+    <div><h3>Skill for Claude Code</h3><p>One command. It saves one file to <code>~/.claude/skills/already-vibed/</code>.</p>
+      <pre id="c1">curl -fsSL {{BASE}}/install.sh | sh</pre><button class="copy" type="button" data-for="c1">Copy command</button>
+      <h3>MCP server</h3><p>For Claude Code, Cursor or any MCP client. Streamable HTTP, no key.</p>
+      <pre id="c2">claude mcp add --transport http already-vibed {{BASE}}/mcp</pre><button class="copy" type="button" data-for="c2">Copy command</button></div>
+    <div><h3>Public API</h3><p>Free, no key, JSON by default.</p>
+      <pre id="c3">curl "{{BASE}}/api/search?q=habit+tracker"</pre><button class="copy" type="button" data-for="c3">Copy command</button>
+      <p><code>GET /api/search?q=&amp;limit=&amp;format=text</code> matches, roast and next step<br>
+      <code>GET /api/projects?tag=</code> the whole catalog<br>
+      <code>GET /api/projects/&lt;slug&gt;</code> one entry<br>
+      <code>POST /api/projects</code> add an entry (confirmed by e-mail)<br>
+      <code>POST /mcp</code> tools <code>check_before_vibe_coding</code>, <code>get_project</code></p></div>
+  </div>
+</div></section>
+
+<section id="add"><div class="wrap">
+  <h2>Add a project</h2>
+  <p class="sub">Anyone can add a vibe-coded project that is publicly visible on GitHub or the web. We check that the link works and send a confirmation link to the address you enter. The entry shows up after you confirm. Up to three entries per address per day. Your e-mail is never shown and we keep only a one-way hash of it.</p>
+  <form class="add" id="addForm" novalidate>
+    <div><label for="f-name">Project name</label><input id="f-name" name="name" required maxlength="80"></div>
+    <div><label for="f-url">Public link</label><input id="f-url" name="url" type="url" required placeholder="https://github.com/..." maxlength="400"></div>
+    <div class="full"><label for="f-desc">What it does</label><textarea id="f-desc" name="description" rows="3" required maxlength="1000" placeholder="One or two sentences. Markdown is fine."></textarea></div>
+    <div><label for="f-author">Author (public profile name)</label><input id="f-author" name="author" maxlength="80"></div>
+    <div><label for="f-aurl">Author profile link</label><input id="f-aurl" name="author_url" type="url" maxlength="300"></div>
+    <div><label for="f-country">Country of origin</label><input id="f-country" name="country" maxlength="40"></div>
+    <div><label for="f-users">Users or stars</label><input id="f-users" name="users" inputmode="numeric" maxlength="9"></div>
+    <div class="full"><label for="f-disc">Where people wrote about it</label><input id="f-disc" name="discussed_url" type="url" placeholder="Show HN, Product Hunt, a blog post" maxlength="400"></div>
+    <div class="full"><label for="f-email">Your e-mail, for the confirmation link</label><input id="f-email" name="email" type="email" required autocomplete="email" maxlength="254"><p class="hint">Not published, not stored in plain text, never used for anything else.</p></div>
+    <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+    <input type="hidden" name="t" id="t">
+    <button type="submit">Send for confirmation</button>
+    <p class="msg full" id="addMsg" hidden role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">Already Vibed is satire with a useful catalog inside. The jokes are aimed at whoever is about to rebuild something, never at the people listed here: shipping is shipping. Entries come from public posts and show only public facts. Want an entry changed or removed? <a href="https://github.com/jindraregal/already-vibed/issues">Open an issue</a>.</div></footer>
+<script src="/app.js" defer></script>
+</body></html>
