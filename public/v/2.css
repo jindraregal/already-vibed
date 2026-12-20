@@ -14,3 +14,5 @@ h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.04em}section{border-bottom:2p
 .agent pre{background:#fff;color:#111;border:0}
 .big{color:var(--ink);font-size:clamp(90px,14vw,180px);letter-spacing:-.05em}.next{border-left:4px solid var(--pine)}
 ol.list,ol.list li{border-color:#111}.n{color:var(--ink)}pre{background:#f4f4f4;border:0}
+.verdict{grid-template-columns:minmax(0,280px) 1fr}.big small{font-weight:400}
+@media (max-width:760px){.verdict{grid-template-columns:1fr}}

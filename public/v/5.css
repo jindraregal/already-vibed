@@ -14,3 +14,4 @@ section{background:#fff;margin:22px auto;max-width:1080px;border-radius:28px;bor
 .steps b{background:#fff;border:2px solid var(--ink);color:var(--ink)}
 .results,pre,.copy,form.add input,form.add textarea,.msg{border:2px solid var(--ink);border-radius:14px}
 .big{color:var(--ink)}.next{border-left:4px solid var(--pine)}footer{color:var(--ink)}
+@media (max-width:760px){.ask button{border-radius:0 0 18px 18px;border-left:0;border-top:3px solid var(--ink)}}
