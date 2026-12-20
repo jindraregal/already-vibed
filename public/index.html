@@ -5,13 +5,12 @@
 <meta property="og:title" content="Been Vibed"><meta property="og:description" content="Don't vibe-code that bull#$@!% again. Check who already built it.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v={{V}}"></head>
 <body>
-<div class="strip"><div class="wrap"><span>December edition. Some things don't need to be built again.</span><span>Search first. Spend the credits on presents.</span></div></div>
 <div class="banner" id="banner" hidden><div class="wrap"></div></div>
 <header><div class="wrap">
-  <div><h1 class="mark">Been <span>Vibed</span></h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
+  <div><h1 class="mark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="20" height="20" fill="#111"/><rect x="10" y="10" width="20" height="20" fill="#1537c9"/><rect x="10" y="10" width="12" height="12" fill="#fff"/></svg>Been Vibed</h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
   <nav aria-label="Sections"><span class="count" id="total">99</span><span>things already built</span>
     <a href="#agent" class="navcta">Add to your agent</a><a href="#catalog-h">Catalog</a><a href="#skill">MCP and API</a><a href="#add">Add a project</a></nav>
 </div></header>
@@ -30,7 +29,7 @@
 <section class="agent" id="agent"><div class="wrap">
   <div class="agent-why"><h2>Let your agent watch you</h2>
     <p class="agent-lead">So you don't vibe-code things that already exist.</p>
-    <ol class="steps"><li><b>1</b>Copy the prompt.</li><li><b>2</b>Paste it into Claude Code, Cursor or any coding agent.</li><li><b>3</b>Next time you say "build me...", it checks this catalog first and shows who already did it.</li></ol></div>
+    <ol class="steps"><li><b>1</b>Copy the prompt.</li><li><b>2</b>Paste it into your coding agent.</li><li><b>3</b>Next "build me...", it checks here first.</li></ol></div>
   <div class="agent-do"><button class="install" type="button" id="installBtn" data-for="prompt">Copy install prompt</button>
     <p class="hint" id="installMsg" role="status">Takes 10 seconds. Free, no account, no key.</p>
     <details><summary>See the prompt</summary><pre id="prompt">Set up Been Vibed for me, so you check before we build something that already exists.
@@ -46,14 +45,13 @@ From now on, whenever I start a new app, tool, game or side project, first ask B
 
 <section><div class="wrap">
   <h2 id="catalog-h">The catalog</h2>
-  <p class="sub">Projects people showed off as vibe-coded, ranked by traction. Numbers from GitHub and Hacker News at listing time.</p>
+  <p class="sub">Ranked by GitHub stars and Hacker News points.</p>
   <div class="filters" id="filters" aria-label="Filter by topic"></div>
   <div id="catalog"><p class="empty">Loading the catalog...</p></div>
 </div></section>
 
 <section id="skill"><div class="wrap">
   <h2>MCP and API</h2>
-  <p class="sub">The prompt above does this for you. Here is the manual way.</p>
   <div class="grid2">
     <div><h3>Skill for Claude Code</h3><p>One command, one file in <code>~/.claude/skills/</code>.</p>
       <pre id="c1">curl -fsSL {{BASE}}/install.sh | sh</pre><button class="copy" type="button" data-for="c1">Copy command</button>
@@ -70,7 +68,7 @@ From now on, whenever I start a new app, tool, game or side project, first ask B
 
 <section id="add"><div class="wrap">
   <h2>Add a project</h2>
-  <p class="sub">Any public vibe-coded project. We check the link and e-mail you a confirmation link; the entry goes live after you confirm. Three a day per address. We keep only a hash of your e-mail.</p>
+  <p class="sub">Public projects only. You confirm by e-mail.</p>
   <form class="add" id="addForm" novalidate>
     <div><label for="f-name">Project name</label><input id="f-name" name="name" required maxlength="80"></div>
     <div><label for="f-url">Public link</label><input id="f-url" name="url" type="url" required placeholder="https://github.com/..." maxlength="400"></div>
@@ -88,6 +86,6 @@ From now on, whenever I start a new app, tool, game or side project, first ask B
   </form>
 </div></section>
 </main>
-<footer><div class="wrap">Satire with a useful catalog inside. The jokes target whoever is about to rebuild something, never the people listed: shipping is shipping. Want an entry changed or removed? <a href="https://github.com/jindraregal/already-vibed/issues">Open an issue</a>.</div></footer>
+<footer><div class="wrap">Satire. The jokes are for whoever is about to rebuild, never for the people listed. <a href="https://github.com/jindraregal/already-vibed/issues">Fix an entry</a>.</div></footer>
 <script src="/app.js?v={{V}}" defer></script>
 </body></html>

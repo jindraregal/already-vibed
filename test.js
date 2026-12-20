@@ -35,10 +35,8 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   const old = await fetch(B + '/?q=x', { redirect: 'manual', headers: { 'x-forwarded-host': 'alreadyvibed.wilido.com' } });
   assert.equal(old.status, 301); assert.equal(old.headers.get('location'), 'http://localhost:' + port + '/?q=x');
   assert.equal((await fetch(B + '/api/search?q=x', { headers: { 'x-forwarded-host': 'alreadyvibed.wilido.com' } })).status, 200, 'API answers on old host');
-  for (const n of [1, 2, 3, 4, 5]) {
-    const vh = await (await fetch(B + '/' + n)).text();
-    assert(vh.includes('/v/' + n + '.css') && vh.includes('noindex') && vh.includes('installBtn') && !vh.includes('class="strip"'), 'variant ' + n);
-  }
+    assert.equal((await fetch(B + '/2', { redirect: 'manual' })).status, 301, 'old previews redirect');
+  assert(html.includes('class="logo"') && html.includes('Archivo') && !html.includes('class="strip"'), 'swiss main page');
   const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
   const ins = await (await fetch(B + '/install.sh')).text(); assert(ins.includes('$HOME/.claude/skills'));
   console.log('OK');

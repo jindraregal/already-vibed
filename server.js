@@ -312,23 +312,7 @@ function readBody(req, max = 32768) {
     req.on('data', c => { n += c.length; if (n > max) { reject(new Error('too large')); req.destroy(); } else chunks.push(c); });
     req.on('end', () => resolve(Buffer.concat(chunks).toString('utf8'))); req.on('error', reject); });
 }
-// Style variants /1 to /5 (design-skill tastes): same page, one font family each, less text.
-const VARIANTS = JSON.parse(fs.readFileSync(path.join(PUB, 'v', 'variants.json'), 'utf8'));
-function variantPage(n) {
-  const v = VARIANTS[n];
-  const nav = Object.entries(VARIANTS).map(([k, x]) => k === n ? `<b>${k} ${x.name}</b>` : `<a href="/${k}">${k} ${x.name}</a>`).join(' · ');
-  return tpl('index.html')
-    .replace(/family=[^"&]+/, 'family=' + v.font)
-    .replace(/<link rel="stylesheet" href="\/style\.css\?v=(\w+)">/, (m, h) => m + `<link rel="stylesheet" href="/v/${n}.css?v=${h}"><meta name="robots" content="noindex">`)
-    .replace(/<div class="strip">[\s\S]*?<\/div><\/div>\n/, '')
-    .replace(/<p class="sub">Projects people[^<]*<\/p>/, '<p class="sub">Ranked by GitHub stars and Hacker News points.</p>')
-    .replace(/<p class="sub">The prompt above[^<]*<\/p>/, '')
-    .replace(/<p class="sub">Any public vibe-coded[^<]*<\/p>/, '<p class="sub">Public projects only. You confirm by e-mail.</p>')
-    .replace(/Paste it into Claude Code, Cursor or any coding agent\./, 'Paste it into your coding agent.')
-    .replace(/Next time you say "build me\.\.\.", it checks this catalog first and shows who already did it\./, 'Next "build me...", it checks here first.')
-    .replace(/<footer><div class="wrap">[\s\S]*?<\/div><\/footer>/, `<footer><div class="wrap">Satire. The jokes are for whoever is about to rebuild, never for the people listed. <a href="https://github.com/jindraregal/already-vibed/issues">Fix an entry</a>.<p>Style ${nav}</p></div></footer>`);
-}
-const ASSET_V = crypto.createHash('sha1').update(['style.css', 'app.js', 'v/1.css', 'v/2.css', 'v/3.css', 'v/4.css', 'v/5.css'].map(f => fs.readFileSync(path.join(PUB, f))).join('')).digest('hex').slice(0, 10);
+const ASSET_V = crypto.createHash('sha1').update(['style.css', 'app.js'].map(f => fs.readFileSync(path.join(PUB, f))).join('')).digest('hex').slice(0, 10);
 const tpl = f => fs.readFileSync(path.join(PUB, f), 'utf8').replaceAll('{{BASE}}', BASE).replaceAll('{{V}}', ASSET_V);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -374,11 +358,7 @@ const server = http.createServer(async (req, res) => {
       const slug = confirm(u.searchParams.get('t'));
       res.writeHead(303, { location: slug ? '/?confirmed=' + encodeURIComponent(slug) : '/?confirm=expired' }); return res.end();
     }
-    const vm = u.pathname.match(/^\/([1-5])\/?$/);
-    if (vm) {
-      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' });
-      return res.end(variantPage(vm[1]));
-    }
+    if (/^\/[1-5]\/?$/.test(u.pathname)) { res.writeHead(301, { location: '/' }); return res.end(); } // old style previews
     if (u.pathname.startsWith('/p/')) {
       const row = db.prepare("SELECT * FROM projects WHERE slug=? AND status='live'").get(decodeURIComponent(u.pathname.slice(3)));
       if (!row) return sendText(res, 404, 'Not found');
