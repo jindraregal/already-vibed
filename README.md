@@ -1,6 +1,6 @@
 # Already Vibed
 
-> Don't vibe-code that bullshit again.
+> Don't vibe-code that bull#$@!% again.
 
 A small satirical catalog of vibe-coded projects. Before you start building, it tells you who already did it,
 roasts you a little and suggests a better next step. Live at https://alreadyvibed.wilido.com.

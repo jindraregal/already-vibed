@@ -43,9 +43,15 @@ fetch('/api/projects').then(r => r.json()).then(d => {
   $('#filters').addEventListener('click', e => { const b = e.target.closest('button'); if (b) renderCatalog(b.dataset.tag); });
   renderCatalog('');
 });
-document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
-  await navigator.clipboard.writeText(document.getElementById(b.dataset.for).textContent.trim());
-  const t = b.textContent; b.textContent = 'Copied'; setTimeout(() => b.textContent = t, 1500);
+async function copyText(s) {
+  try { await navigator.clipboard.writeText(s); return true; } catch {}
+  const ta = document.createElement('textarea'); ta.value = s; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} ta.remove(); return ok;
+}
+document.querySelectorAll('.copy, .install').forEach(b => b.addEventListener('click', async () => {
+  const ok = await copyText(document.getElementById(b.dataset.for).textContent.trim());
+  const t = b.textContent; b.textContent = ok ? 'Copied' : 'Copy failed, open the prompt below'; setTimeout(() => b.textContent = t, 2000);
+  if (b.id === 'installBtn' && ok) $('#installMsg').textContent = 'Copied. Now paste it into your agent.';
 }));
 $('#t').value = Date.now();
 $('#addForm').addEventListener('submit', async e => {

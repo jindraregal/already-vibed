@@ -122,24 +122,24 @@ function traction(p) {
 const pickOne = (arr, seed) => arr[Math.abs([...seed].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)) % arr.length];
 function roast(q, results) {
   const n = results.length, top = results[0];
-  if (!String(q || '').trim()) return { roast: 'Type the thing you were about to vibe-code. We will wait. Your credits will not.', next_step: 'Describe the idea in a few words.' };
+  if (!String(q || '').trim()) return { roast: "Type the thing you were about to vibe-code. We'll wait. Your credits won't.", next_step: 'Describe the idea in a few words.' };
   if (!n) return {
     roast: pickOne([
-      'Nothing in the catalog. Either you found a real gap or you described it in words nobody else uses. Search GitHub once more before you burn a weekend of credits.',
-      'No match. Suspicious, but fine. Check GitHub and Product Hunt for two minutes, then go build it, and list it here so the next person can stop.',
+      'Nothing here. Either a real gap or words nobody else uses. Search GitHub once before you burn a weekend of credits.',
+      'No match. Suspicious, but fine. Two minutes on GitHub, then build it and list it here.',
     ], q),
-    next_step: 'Spend two minutes on GitHub search. If it is still empty, build it and add it to Already Vibed.' };
+    next_step: 'Two minutes on GitHub search. Still empty? Build it and add it here.' };
   const t = traction(top);
   const lines = n >= 5 ? [
-    n + ' people already did this. You would be number ' + (n + 1) + ', and number ' + (n + 1) + ' does not get a Show HN.',
-    'This has been built ' + n + ' times. The world does not need your version, it needs you to read a README.',
-    'Congratulations, you had the same idea as ' + n + ' other people. Spend the credits on Christmas presents instead.',
+    n + ' people already did this. Number ' + (n + 1) + " doesn't get a Show HN.",
+    'Built ' + n + ' times already. Read a #$@!% README.',
+    'Holy #$@!%, ' + n + ' people had your idea. Spend the credits on Christmas presents.',
   ] : [
-    'Somebody already shipped this: ' + top.name + (t ? ' (' + t + ')' : '') + '. Your weekend just got freed up.',
-    top.name + ' exists' + (t ? ', with ' + t : '') + '. Opening a pull request costs fewer tokens than starting over.',
-    'Before you type "build me" into an agent: ' + top.name + ' already does it. Merry Christmas, you saved some credits.',
+    'Somebody already shipped this: ' + top.name + (t ? ' (' + t + ')' : '') + '. Your weekend is free.',
+    top.name + ' exists' + (t ? ', with ' + t : '') + '. A pull request costs fewer #$@!% tokens than starting over.',
+    'What the #$@!%? ' + top.name + ' already does it. Merry Christmas, credits saved.',
   ];
-  return { roast: pickOne(lines, q), next_step: 'Try ' + top.name + ' first (' + top.url + '). If something is missing, open an issue or a pull request there. Build your own only for a difference you can name in one sentence.' };
+  return { roast: pickOne(lines, q), next_step: 'Try ' + top.name + ' first (' + top.url + '). Missing something? Open an issue or a pull request there. Build your own only for a difference you can name in one sentence.' };
 }
 function answer(q, limit) {
   const { results } = search(q, limit);

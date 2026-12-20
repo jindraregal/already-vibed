@@ -11,6 +11,7 @@ header .wrap{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:en
 .mark span{color:var(--red)}
 .tag{font:800 clamp(20px,3vw,30px)/1.1 var(--display);margin:12px 0 0;text-transform:uppercase}
 nav{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font:500 14px/1.4 var(--mono)}
+.navcta{background:var(--red);color:#fff;padding:6px 10px;text-decoration:none;margin:4px 0}.navcta:hover{background:var(--ink);color:#fff}
 nav .count{font:800 44px/1 var(--display);color:var(--red)}
 .console{background:var(--inv);color:var(--inv-ink);padding:36px 0 40px}
 .console label{display:block;font:500 13px/1.4 var(--mono);color:var(--inv-muted);margin-bottom:10px;text-transform:uppercase}
@@ -67,7 +68,20 @@ form.add button:disabled{opacity:.6;cursor:wait}
 .banner{background:var(--green);color:#fff;font:500 15px/1.5 var(--mono);padding:12px 0}
 footer{padding:28px 0 48px;font:500 13px/1.7 var(--mono);color:var(--muted)}
 .empty{font:500 15px/1.5 var(--mono);color:var(--muted);padding:16px 0}
+.agent{background:var(--red);color:#fff}
+.agent .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.agent h2{color:#fff}
+.agent-lead{font:800 clamp(22px,3vw,32px)/1.1 var(--display);text-transform:uppercase;margin:0 0 18px}
+.steps{list-style:none;margin:0;padding:0;font:400 17px/1.45 var(--body)}
+.steps li{display:flex;gap:12px;align-items:baseline;margin-bottom:8px}
+.steps b{font:900 26px/1 var(--display);min-width:18px}
+.install{width:100%;border:0;background:var(--ink);color:#fff;font:900 clamp(30px,4vw,44px)/1 var(--display);text-transform:uppercase;padding:26px 20px;cursor:pointer;box-shadow:8px 8px 0 #fff}
+.install:hover{background:#000;transform:translate(2px,2px);box-shadow:6px 6px 0 #fff}
+.install:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.agent .hint{font:500 14px/1.5 var(--mono);margin:18px 0 10px}
+.agent summary{font:500 13px/1.4 var(--mono);text-transform:uppercase;cursor:pointer}
+.agent pre{margin-top:10px;font-size:13px;word-break:normal}
 @media (max-width:760px){header .wrap{grid-template-columns:1fr}nav{align-items:flex-start}
 .verdict{grid-template-columns:1fr;gap:12px}ol.list li{grid-template-columns:36px minmax(0,1fr)}.nums{grid-column:2;text-align:left}.nums b{display:inline;font-size:22px;margin-right:6px}
-.grid2,form.add{grid-template-columns:1fr}.ask{flex-direction:column}.ask button{padding:14px}}
+.grid2,form.add,.agent .wrap{grid-template-columns:1fr}.ask{flex-direction:column}.ask button{padding:14px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
