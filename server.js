@@ -1,4 +1,4 @@
-// Already Vibed: catalog of things somebody already vibe-coded. One file, no dependencies.
+// Been Vibed: catalog of things somebody already vibe-coded. One file, no dependencies.
 // Node 22+ (node:sqlite). State in $STATE_DIR (SQLite). Optional SMTP for e-mail confirmation.
 'use strict';
 const http = require('node:http');
@@ -13,6 +13,7 @@ const { DatabaseSync } = require('node:sqlite');
 const PORT = +process.env.PORT || 3000;
 const STATE = process.env.STATE_DIR || path.join(__dirname, 'state');
 const BASE = (process.env.BASE_URL || 'http://localhost:' + PORT).replace(/\/$/, '');
+const BASE_HOST = (() => { try { return new URL(BASE).host.toLowerCase(); } catch { return ''; } })();
 const PER_EMAIL_DAY = 3, PER_IP_DAY = 10, TOKEN_HOURS = 48;
 fs.mkdirSync(STATE, { recursive: true });
 
@@ -146,7 +147,7 @@ function answer(q, limit) {
   return { query: q, count: results.length, ...roast(q, results), results };
 }
 function answerText(a) {
-  const out = ['ALREADY VIBED: "' + a.query + '"', '', a.roast, ''];
+  const out = ['BEEN VIBED: "' + a.query + '"', '', a.roast, ''];
   a.results.forEach((p, i) => {
     out.push((i + 1) + '. ' + p.name + ' - ' + p.url);
     out.push('   ' + p.description.slice(0, 200));
@@ -173,7 +174,7 @@ async function urlExists(u) {
     if (!addrs.length || addrs.some(a => isPrivate(a.address))) return 'That address is not public.';
     let res;
     try { res = await fetch(url, { method: 'GET', redirect: 'manual', signal: AbortSignal.timeout(8000),
-      headers: { 'user-agent': 'AlreadyVibedLinkCheck/1.0 (+' + BASE + ')' } }); } catch { return 'The page did not answer within 8 seconds.'; }
+      headers: { 'user-agent': 'BeenVibedLinkCheck/1.0 (+' + BASE + ')' } }); } catch { return 'The page did not answer within 8 seconds.'; }
     try { res.body && res.body.cancel(); } catch {}
     if (res.status >= 300 && res.status < 400 && res.headers.get('location')) { u = res.headers.get('location'); continue; }
     // Some hosts refuse bots (401/403/429) but clearly exist.
@@ -211,9 +212,9 @@ async function submit(body, ip) {
   const token = crypto.randomBytes(24).toString('base64url');
   db.prepare('INSERT INTO pending (token,project_id,email_hash,ip_hash) VALUES (?,?,?,?)').run(token, r.lastInsertRowid, eh, ih);
   try {
-    await sendMail(p.email, 'Confirm your entry on Already Vibed',
-      'Somebody (hopefully you) submitted "' + p.name + '" to Already Vibed.\r\n\r\nConfirm it here and it goes live:\r\n' + BASE + '/confirm?t=' + token +
-      '\r\n\r\nThe link works for ' + TOKEN_HOURS + ' hours. If this was not you, ignore this e-mail and nothing gets published.\r\nWe do not store this address, only a one-way hash for the daily limit.\r\n\r\nAlready Vibed\r\n' + BASE + '\r\n');
+    await sendMail(p.email, 'Confirm your entry on Been Vibed',
+      'Somebody (hopefully you) submitted "' + p.name + '" to Been Vibed.\r\n\r\nConfirm it here and it goes live:\r\n' + BASE + '/confirm?t=' + token +
+      '\r\n\r\nThe link works for ' + TOKEN_HOURS + ' hours. If this was not you, ignore this e-mail and nothing gets published.\r\nWe do not store this address, only a one-way hash for the daily limit.\r\n\r\nBeen Vibed\r\n' + BASE + '\r\n');
   } catch (e) {
     console.error('mail', e.message);
     db.prepare('DELETE FROM pending WHERE token=?').run(token); db.prepare('DELETE FROM projects WHERE id=?').run(r.lastInsertRowid);
@@ -242,7 +243,7 @@ function sendMail(to, subject, text) {
   const msg = ['From: ' + from, 'To: ' + to, 'Subject: ' + subject, 'Date: ' + new Date().toUTCString(),
     'Message-ID: <' + crypto.randomUUID() + '@' + fromAddr.split('@')[1] + '>', 'MIME-Version: 1.0',
     'Content-Type: text/plain; charset=utf-8', 'Content-Transfer-Encoding: 8bit', '', text.replace(/^\./gm, '..')].join('\r\n');
-  const steps = [['', 220], ['EHLO already-vibed', 250], ['AUTH LOGIN', 334], [Buffer.from(user).toString('base64'), 334],
+  const steps = [['', 220], ['EHLO been-vibed', 250], ['AUTH LOGIN', 334], [Buffer.from(user).toString('base64'), 334],
     [Buffer.from(process.env.SMTP_PASS).toString('base64'), 235], ['MAIL FROM:<' + fromAddr + '>', 250], ['RCPT TO:<' + to + '>', 250],
     ['DATA', 354], [msg + '\r\n.', 250], ['QUIT', 221]];
   return new Promise((resolve, reject) => {
@@ -280,7 +281,7 @@ function mcp(msg) {
   const err = (code, message) => ({ jsonrpc: '2.0', id, error: { code, message } });
   switch (method) {
     case 'initialize': return ok({ protocolVersion: params.protocolVersion || '2025-06-18', capabilities: { tools: { listChanged: false } },
-      serverInfo: { name: 'already-vibed', title: 'Already Vibed', version: '1.0.0' },
+      serverInfo: { name: 'been-vibed', title: 'Been Vibed', version: '1.0.0' },
       instructions: 'Before the user starts vibe-coding something new, call check_before_vibe_coding with the idea. Show the matches with links, deliver the roast in one line (aim it at the user, never at the authors listed), then the next step.' });
     case 'ping': return ok({});
     case 'tools/list': return ok({ tools: MCP_TOOLS });
@@ -320,6 +321,12 @@ const server = http.createServer(async (req, res) => {
   const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
   try {
     if (u.pathname === '/healthz') return sendText(res, 200, 'ok');
+    // Pages opened on another host (old subdomain, www) move to BASE; API, MCP and install files answer on every host.
+    const host = String(req.headers['x-forwarded-host'] || req.headers.host || '').split(',')[0].trim().toLowerCase();
+    if (BASE_HOST && host && host !== BASE_HOST && !host.startsWith('localhost') && !host.startsWith('127.') && req.method === 'GET' &&
+        !/^\/(api\/|mcp|healthz|install\.sh|skill\.md|llms\.txt|confirm)/.test(u.pathname)) {
+      res.writeHead(301, { location: BASE + u.pathname + u.search }); return res.end();
+    }
     if (req.method === 'OPTIONS') { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET,POST,OPTIONS', 'access-control-allow-headers': 'content-type,mcp-protocol-version,mcp-session-id,accept' }); return res.end(); }
     if (u.pathname === '/mcp') {
       if (req.method !== 'POST') { res.writeHead(405, { allow: 'POST' }); return res.end(); }
@@ -371,4 +378,4 @@ const server = http.createServer(async (req, res) => {
     sendText(res, 404, 'Not found');
   } catch (e) { console.error(e); if (!res.headersSent) sendJson(res, 500, { error: 'server error' }); }
 });
-server.listen(PORT, () => console.log('already-vibed on :' + PORT + ', ' + db.prepare("SELECT count(*) c FROM projects WHERE status='live'").get().c + ' live entries, mail ' + (mailReady() ? 'on' : 'off')));
+server.listen(PORT, () => console.log('been-vibed on :' + PORT + ', ' + db.prepare("SELECT count(*) c FROM projects WHERE status='live'").get().c + ' live entries, mail ' + (mailReady() ? 'on' : 'off')));

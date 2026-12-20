@@ -16,11 +16,11 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   for (const q of ['token usage monitor', 'run Claude Code on my phone', 'draw a fish game', 'open source Lovable', 'multiplayer flight simulator', 'quantum knitting planner']) {
     r = await j('/api/search?q=' + encodeURIComponent(q)); console.log(q, '->', r.body.count, r.body.results.slice(0, 3).map(p => p.name).join(', '));
   }
-  const t = await (await fetch(B + '/api/search?q=chess&format=text')).text(); assert(t.includes('ALREADY VIBED'));
+  const t = await (await fetch(B + '/api/search?q=chess&format=text')).text(); assert(t.includes('BEEN VIBED'));
   r = await j('/api/projects'); assert(r.body.count > 90, 'catalog seeded');
   r = await j('/api/projects/draw-a-fish'); assert.equal(r.body.name, 'Draw a Fish');
   r = await mcp({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '1' } } });
-  assert.equal(r.body.result.serverInfo.name, 'already-vibed');
+  assert.equal(r.body.result.serverInfo.name, 'been-vibed');
   assert.equal((await fetch(B + '/mcp', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) })).status, 202);
   r = await mcp({ jsonrpc: '2.0', id: 2, method: 'tools/list' }); assert.equal(r.body.result.tools.length, 2);
   r = await mcp({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'check_before_vibe_coding', arguments: { idea: 'claude code session manager' } } });
@@ -31,8 +31,11 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   r = await post({ name: 'x', url: 'https://drawafish.com/', description: 'y', email: 'a@b.cz' });
   console.log('dup/no-mail ->', r.status, r.body.error);
   assert.equal((await fetch(B + '/confirm?t=bad', { redirect: 'manual' })).headers.get('location'), '/?confirm=expired');
-  const html = await (await fetch(B + '/')).text(); assert(html.includes('Already') && !html.includes('{{BASE}}'));
-  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('name: already-vibed') && sk.includes('localhost:' + port));
+  const html = await (await fetch(B + '/')).text(); assert(html.includes('Been') && !html.includes('{{BASE}}'));
+  const old = await fetch(B + '/?q=x', { redirect: 'manual', headers: { 'x-forwarded-host': 'alreadyvibed.wilido.com' } });
+  assert.equal(old.status, 301); assert.equal(old.headers.get('location'), 'http://localhost:' + port + '/?q=x');
+  assert.equal((await fetch(B + '/api/search?q=x', { headers: { 'x-forwarded-host': 'alreadyvibed.wilido.com' } })).status, 200, 'API answers on old host');
+  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
   const ins = await (await fetch(B + '/install.sh')).text(); assert(ins.includes('$HOME/.claude/skills'));
   console.log('OK');
   srv.kill(); fs.rmSync(state, { recursive: true, force: true });

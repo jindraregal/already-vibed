@@ -5,7 +5,7 @@ services:
     environment:
       # Coolify routes the domain to port 3000
       - SERVICE_FQDN_WEB_3000
-      - BASE_URL=${BASE_URL:-https://alreadyvibed.wilido.com}
+      - BASE_URL=${BASE_URL:-https://beenvibed.wilido.com}
       - SMTP_HOST=${SMTP_HOST:-}
       - SMTP_PORT=${SMTP_PORT:-465}
       - SMTP_USER=${SMTP_USER:-}

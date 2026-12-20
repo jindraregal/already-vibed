@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Already Vibed: don't vibe-code that bull#$@!% again</title>
+<title>Been Vibed: don't vibe-code that bull#$@!% again</title>
 <meta name="description" content="Before you vibe-code it, check who already did. A catalog of vibe-coded projects, plus a prompt that teaches your coding agent to check it for you.">
-<meta property="og:title" content="Already Vibed"><meta property="og:description" content="Don't vibe-code that bull#$@!% again. Check who already built it.">
+<meta property="og:title" content="Been Vibed"><meta property="og:description" content="Don't vibe-code that bull#$@!% again. Check who already built it.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -11,7 +11,7 @@
 <div class="strip"><div class="wrap"><span>December edition. Some things don't need to be built again.</span><span>Search first. Spend the credits on presents.</span></div></div>
 <div class="banner" id="banner" hidden><div class="wrap"></div></div>
 <header><div class="wrap">
-  <div><h1 class="mark">Already <span>Vibed</span></h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
+  <div><h1 class="mark">Been <span>Vibed</span></h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
   <nav aria-label="Sections"><span class="count" id="total">99</span><span>things already built</span>
     <a href="#agent" class="navcta">Add to your agent</a><a href="#catalog-h">Catalog</a><a href="#skill">MCP and API</a><a href="#add">Add a project</a></nav>
 </div></header>
@@ -33,15 +33,15 @@
     <ol class="steps"><li><b>1</b>Copy the prompt.</li><li><b>2</b>Paste it into Claude Code, Cursor or any coding agent.</li><li><b>3</b>Next time you say "build me...", it checks this catalog first and shows who already did it.</li></ol></div>
   <div class="agent-do"><button class="install" type="button" id="installBtn" data-for="prompt">Copy install prompt</button>
     <p class="hint" id="installMsg" role="status">Takes 10 seconds. Free, no account, no key.</p>
-    <details><summary>See the prompt</summary><pre id="prompt">Set up Already Vibed for me, so you check before we build something that already exists.
+    <details><summary>See the prompt</summary><pre id="prompt">Set up Been Vibed for me, so you check before we build something that already exists.
 
 If you are Claude Code, run:
 curl -fsSL {{BASE}}/install.sh | sh
-It saves one skill file to ~/.claude/skills/already-vibed/.
+It saves one skill file to ~/.claude/skills/been-vibed/.
 
 If you are another agent, add the MCP server {{BASE}}/mcp (streamable HTTP, no key).
 
-From now on, whenever I start a new app, tool, game or side project, first ask Already Vibed whether it exists. Show me the top matches with links, roast me in one line, and suggest using or forking the best match. Build only if I still want to. Confirm when it is set up.</pre></details></div>
+From now on, whenever I start a new app, tool, game or side project, first ask Been Vibed whether it exists. Show me the top matches with links, roast me in one line, and suggest using or forking the best match. Build only if I still want to. Confirm when it is set up.</pre></details></div>
 </div></section>
 
 <section><div class="wrap">
@@ -58,7 +58,7 @@ From now on, whenever I start a new app, tool, game or side project, first ask A
     <div><h3>Skill for Claude Code</h3><p>One command, one file in <code>~/.claude/skills/</code>.</p>
       <pre id="c1">curl -fsSL {{BASE}}/install.sh | sh</pre><button class="copy" type="button" data-for="c1">Copy command</button>
       <h3>MCP server</h3><p>Any MCP client. Streamable HTTP, no key.</p>
-      <pre id="c2">claude mcp add --transport http already-vibed {{BASE}}/mcp</pre><button class="copy" type="button" data-for="c2">Copy command</button></div>
+      <pre id="c2">claude mcp add --transport http been-vibed {{BASE}}/mcp</pre><button class="copy" type="button" data-for="c2">Copy command</button></div>
     <div><h3>Public API</h3><p>Free, no key, JSON.</p>
       <pre id="c3">curl "{{BASE}}/api/search?q=habit+tracker"</pre><button class="copy" type="button" data-for="c3">Copy command</button>
       <p><code>GET /api/search?q=&amp;limit=&amp;format=text</code> matches, roast and next step<br>

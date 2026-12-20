@@ -1,4 +1,4 @@
-# Already Vibed
+# Been Vibed
 > Catalog of vibe-coded projects. Check whether an idea already exists before building it.
 - Search: {{BASE}}/api/search?q=<idea>&format=text
 - Catalog JSON: {{BASE}}/api/projects
