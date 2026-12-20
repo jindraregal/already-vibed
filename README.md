@@ -25,4 +25,4 @@ well-known public ones. Only public facts: name, link, public profile name, publ
 
 ## Deploy
 
-Coolify on Mary, docker compose with the `already-vibed-state` volume. Pushing to `main` deploys.
+Coolify on Mary, docker compose with the `already-vibed-data` volume (owned by the `node` user). Pushing to `main` deploys.
