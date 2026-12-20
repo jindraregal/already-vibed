@@ -68,5 +68,5 @@ $('#addForm').addEventListener('submit', async e => {
 });
 const sp = new URLSearchParams(location.search);
 if (sp.get('confirmed')) { $('#banner').hidden = false; $('#banner').querySelector('.wrap').textContent = 'Confirmed. Your entry is live and the next person will find it before they burn their credits.'; }
-if (sp.get('confirm') === 'expired') { $('#banner').hidden = false; $('#banner').style.background = 'var(--red)'; $('#banner').querySelector('.wrap').textContent = 'That confirmation link has expired or was already used. Submit the entry again.'; }
+if (sp.get('confirm') === 'expired') { $('#banner').hidden = false; $('#banner').style.background = 'var(--berry)'; $('#banner').querySelector('.wrap').textContent = 'That confirmation link has expired or was already used. Submit the entry again.'; }
 if (sp.get('q')) check(sp.get('q'), false);
