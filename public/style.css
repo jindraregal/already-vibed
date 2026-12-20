@@ -31,6 +31,8 @@ nav .count{font:800 44px/1 var(--display);color:var(--red)}
 .next{font:400 17px/1.5 var(--body);color:var(--inv-ink);border-left:4px solid var(--red);padding-left:14px;margin:0}
 .next b{font-family:var(--mono);font-weight:500;font-size:13px;text-transform:uppercase;display:block;color:var(--inv-muted)}
 .results{background:var(--paper);color:var(--ink);margin-top:28px}
+.results .list{padding:0 20px;border-top:0}
+.results:empty{display:none}
 section{padding:44px 0;border-bottom:4px solid var(--line)}
 h2{font:900 clamp(40px,6vw,64px)/.9 var(--display);text-transform:uppercase;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 24px;max-width:64ch}
