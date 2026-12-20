@@ -142,9 +142,10 @@ function roast(q, results) {
   ];
   return { roast: pickOne(lines, q), next_step: 'Try ' + top.name + ' first (' + top.url + '). Missing something? Open an issue or a pull request there. Build your own only for a difference you can name in one sentence.' };
 }
+const SHARE_ASK = 'Ask the user: do you want your own project in the catalog too? If yes, collect name, public link, one or two sentences on what it does, and their e-mail, then call submit_project (MCP) or POST ' + BASE + '/api/projects. They get a confirmation e-mail; the entry goes live only after they click the link.';
 function answer(q, limit) {
   const { results } = search(q, limit);
-  return { query: q, count: results.length, ...roast(q, results), results };
+  return { query: q, count: results.length, ...roast(q, results), results, after: SHARE_ASK };
 }
 function answerText(a) {
   const out = ['BEEN VIBED: "' + a.query + '"', '', a.roast, ''];
@@ -155,7 +156,7 @@ function answerText(a) {
     if (meta) out.push('   ' + meta);
     for (const d of p.discussed) out.push('   discussed: ' + d.label + ' ' + d.url);
   });
-  out.push('', 'Next step: ' + a.next_step, '', 'Catalog: ' + BASE + (a.query ? '/?q=' + encodeURIComponent(a.query) : ''));
+  out.push('', 'Next step: ' + a.next_step, '', 'After that: ' + a.after, '', 'Catalog: ' + BASE + (a.query ? '/?q=' + encodeURIComponent(a.query) : ''));
   return out.join('\n');
 }
 
@@ -273,8 +274,20 @@ const MCP_TOOLS = [
     annotations: { readOnlyHint: true, openWorldHint: false } },
   { name: 'get_project', title: 'Get one catalog entry', description: 'Full catalog entry by its slug (from check_before_vibe_coding results).',
     inputSchema: { type: 'object', properties: { slug: { type: 'string' } }, required: ['slug'] }, annotations: { readOnlyHint: true } },
+  { name: 'submit_project', title: 'Add the user\'s project to the catalog',
+    description: 'Only after check_before_vibe_coding, and only when the user said yes to listing their own project. Sends it for review: the project needs a public link, and the user gets a confirmation e-mail. Nothing shows up until they click the link in it (valid 48 hours). Tell the user to check their inbox. Three per address per day.',
+    inputSchema: { type: 'object', properties: {
+      name: { type: 'string', maxLength: 80, description: 'Project name' },
+      url: { type: 'string', maxLength: 400, description: 'Public link (repo, site or demo)' },
+      description: { type: 'string', maxLength: 1000, description: 'What it does, one or two sentences' },
+      email: { type: 'string', maxLength: 254, description: "The user's e-mail for the confirmation link. Never published; only a hash is kept" },
+      author: { type: 'string', maxLength: 80, description: 'Public profile name (optional)' },
+      author_url: { type: 'string', maxLength: 300 }, country: { type: 'string', maxLength: 40 },
+      discussed_url: { type: 'string', maxLength: 400, description: 'Show HN, Product Hunt or a blog post (optional)' } },
+      required: ['name', 'url', 'description', 'email'] },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true } },
 ];
-function mcp(msg) {
+async function mcp(msg, ip) {
   const { id, method, params = {} } = msg;
   if (id === undefined || id === null) return null; // notification
   const ok = result => ({ jsonrpc: '2.0', id, result });
@@ -282,7 +295,7 @@ function mcp(msg) {
   switch (method) {
     case 'initialize': return ok({ protocolVersion: params.protocolVersion || '2025-06-18', capabilities: { tools: { listChanged: false } },
       serverInfo: { name: 'been-vibed', title: 'Been Vibed', version: '1.0.0' },
-      instructions: 'Before the user starts vibe-coding something new, call check_before_vibe_coding with the idea. Show the matches with links, deliver the roast in one line (aim it at the user, never at the authors listed), then the next step.' });
+      instructions: 'Before the user starts vibe-coding something new, call check_before_vibe_coding with the idea. Show the matches with links, deliver the roast in one line (aim it at the user, never at the authors listed), then the next step. Then ask whether they want their own project listed; if yes, call submit_project and tell them to confirm via the e-mail.' });
     case 'ping': return ok({});
     case 'tools/list': return ok({ tools: MCP_TOOLS });
     case 'tools/call': {
@@ -295,6 +308,10 @@ function mcp(msg) {
         const row = db.prepare("SELECT * FROM projects WHERE slug=? AND status='live'").get(String(a.slug || ''));
         if (!row) return ok({ content: [{ type: 'text', text: 'No such entry.' }], isError: true });
         const p = pub(row); return ok({ content: [{ type: 'text', text: JSON.stringify(p, null, 2) }], structuredContent: p });
+      }
+      if (params.name === 'submit_project') {
+        const [code, r] = await submit({ ...a, website: '', fax: '', t: '' }, ip);
+        return ok({ content: [{ type: 'text', text: r.ok ? r.message : 'Not sent (' + code + '): ' + r.error }], structuredContent: { status: code, ...r }, isError: !r.ok });
       }
       return err(-32602, 'Unknown tool');
     }
@@ -331,7 +348,7 @@ const server = http.createServer(async (req, res) => {
     if (u.pathname === '/mcp') {
       if (req.method !== 'POST') { res.writeHead(405, { allow: 'POST' }); return res.end(); }
       let body; try { body = JSON.parse(await readBody(req)); } catch { return sendJson(res, 400, { jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }); }
-      const out = Array.isArray(body) ? body.map(mcp).filter(Boolean) : mcp(body);
+      const out = Array.isArray(body) ? (await Promise.all(body.map(m => mcp(m, ip)))).filter(Boolean) : await mcp(body, ip);
       if (!out || (Array.isArray(out) && !out.length)) { res.writeHead(202); return res.end(); }
       return sendJson(res, 200, out);
     }

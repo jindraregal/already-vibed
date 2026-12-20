@@ -2,5 +2,6 @@
 > Catalog of vibe-coded projects. Check whether an idea already exists before building it.
 - Search: {{BASE}}/api/search?q=<idea>&format=text
 - Catalog JSON: {{BASE}}/api/projects
-- MCP (streamable HTTP): {{BASE}}/mcp, tools check_before_vibe_coding, get_project
+- MCP (streamable HTTP): {{BASE}}/mcp, tools check_before_vibe_coding, get_project, submit_project
+- Add a project: POST {{BASE}}/api/projects (JSON: name, url, description, email); goes live after the e-mail confirmation
 - Skill: {{BASE}}/skill.md (install: curl -fsSL {{BASE}}/install.sh | sh)

@@ -10,7 +10,7 @@
 <body>
 <div class="banner" id="banner" hidden><div class="wrap"></div></div>
 <header><div class="wrap">
-  <div><h1 class="mark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="20" height="20" fill="#111"/><rect x="10" y="10" width="20" height="20" fill="#1537c9"/><rect x="10" y="10" width="12" height="12" fill="#fff"/></svg>Been Vibed</h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
+  <div><h1 class="mark"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="2.5" y="2.5" width="17" height="17" fill="none" stroke="#111" stroke-width="3"/><rect x="10" y="10" width="21" height="21" fill="#fff"/><rect x="12" y="12" width="17" height="17" fill="#1537c9"/></svg>Been Vibed</h1><p class="tag">Don't vibe-code that bull#$@!% again.</p></div>
   <nav aria-label="Sections"><span class="count" id="total">99</span><span>things already built</span>
     <a href="#agent" class="navcta">Add to your agent</a><a href="#catalog-h">Catalog</a><a href="#skill">MCP and API</a><a href="#add">Add a project</a></nav>
 </div></header>
@@ -29,7 +29,7 @@
 <section class="agent" id="agent"><div class="wrap">
   <div class="agent-why"><h2>Let your agent watch you</h2>
     <p class="agent-lead">So you don't vibe-code things that already exist.</p>
-    <ol class="steps"><li><b>1</b>Copy the prompt.</li><li><b>2</b>Paste it into your coding agent.</li><li><b>3</b>Next "build me...", it checks here first.</li></ol></div>
+    <ol class="steps"><li><b>1</b>Copy the prompt.</li><li><b>2</b>Paste it into your coding agent.</li><li><b>3</b>Next "build me...", it checks here first.</li><li><b>4</b>It offers to list your project too. You confirm by e-mail.</li></ol></div>
   <div class="agent-do"><button class="install" type="button" id="installBtn" data-for="prompt">Copy install prompt</button>
     <p class="hint" id="installMsg" role="status">Takes 10 seconds. Free, no account, no key.</p>
     <details><summary>See the prompt</summary><pre id="prompt">Set up Been Vibed for me, so you check before we build something that already exists.
@@ -40,7 +40,7 @@ It saves one skill file to ~/.claude/skills/been-vibed/.
 
 If you are another agent, add the MCP server {{BASE}}/mcp (streamable HTTP, no key).
 
-From now on, whenever I start a new app, tool, game or side project, first ask Been Vibed whether it exists. Show me the top matches with links, roast me in one line, and suggest using or forking the best match. Build only if I still want to. Confirm when it is set up.</pre></details></div>
+From now on, whenever I start a new app, tool, game or side project, first ask Been Vibed whether it exists. Show me the top matches with links, roast me in one line, and suggest using or forking the best match. Build only if I still want to. Then ask if I want my project listed in the catalog; if yes, submit it (submit_project or POST /api/projects) and remind me to click the confirmation e-mail. Confirm when it is set up.</pre></details></div>
 </div></section>
 
 <section><div class="wrap">
@@ -62,7 +62,7 @@ From now on, whenever I start a new app, tool, game or side project, first ask B
       <p><code>GET /api/search?q=&amp;limit=&amp;format=text</code> matches, roast and next step<br>
       <code>GET /api/projects?tag=</code> the catalog<br>
       <code>POST /api/projects</code> add an entry (confirmed by e-mail)<br>
-      <code>POST /mcp</code> tools <code>check_before_vibe_coding</code>, <code>get_project</code></p></div>
+      <code>POST /mcp</code> tools <code>check_before_vibe_coding</code>, <code>get_project</code>, <code>submit_project</code></p></div>
   </div>
 </div></section>
 

@@ -22,7 +22,7 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   r = await mcp({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '1' } } });
   assert.equal(r.body.result.serverInfo.name, 'been-vibed');
   assert.equal((await fetch(B + '/mcp', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) })).status, 202);
-  r = await mcp({ jsonrpc: '2.0', id: 2, method: 'tools/list' }); assert.equal(r.body.result.tools.length, 2);
+  r = await mcp({ jsonrpc: '2.0', id: 2, method: 'tools/list' }); assert.equal(r.body.result.tools.length, 3);
   r = await mcp({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'check_before_vibe_coding', arguments: { idea: 'claude code session manager' } } });
   assert(r.body.result.structuredContent.count > 0);
   const post = b => j('/api/projects', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) });
@@ -37,7 +37,12 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   assert.equal((await fetch(B + '/api/search?q=x', { headers: { 'x-forwarded-host': 'alreadyvibed.wilido.com' } })).status, 200, 'API answers on old host');
     assert.equal((await fetch(B + '/2', { redirect: 'manual' })).status, 301, 'old previews redirect');
   assert(html.includes('class="logo"') && html.includes('Archivo') && !html.includes('class="strip"'), 'swiss main page');
-  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
+  const mc = async (m) => (await (await fetch(B + '/mcp', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: 9, ...m }) })).json()).result;
+  assert((await mc({ method: 'tools/list' })).tools.some(t => t.name === 'submit_project'), 'submit_project listed');
+  const sub = await mc({ method: 'tools/call', params: { name: 'submit_project', arguments: { name: 'x', url: 'https://example.com', description: 'y', email: 'nope' } } });
+  assert(sub.isError && /real e-mail/.test(sub.content[0].text), 'submit_project validates');
+  assert(/After that: Ask the user/.test(await (await fetch(B + '/api/search?q=memory&format=text')).text()), 'search text asks to list');
+  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('submit_project')); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
   const ins = await (await fetch(B + '/install.sh')).text(); assert(ins.includes('$HOME/.claude/skills'));
   console.log('OK');
   srv.kill(); fs.rmSync(state, { recursive: true, force: true });
