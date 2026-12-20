@@ -39,12 +39,12 @@ CREATE VIRTUAL TABLE IF NOT EXISTS fts USING fts5(name, description, tags, autho
 
 // Seed: insert new entries, refresh numbers of existing seed entries. Never touches user entries.
 const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'seed.json'), 'utf8'));
-const upsert = db.prepare(`INSERT INTO projects (slug,name,url,description,author,author_url,country,stars,hn_points,discussed,tags,source,status,added)
-  VALUES (?,?,?,?,?,?,?,?,?,?,?,'seed','live',?)
+const upsert = db.prepare(`INSERT INTO projects (slug,name,url,description,author,author_url,country,stars,hn_points,users,discussed,tags,source,status,added)
+  VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'seed','live',?)
   ON CONFLICT(slug) DO UPDATE SET name=excluded.name, description=excluded.description, stars=excluded.stars,
-  hn_points=excluded.hn_points, discussed=excluded.discussed, tags=excluded.tags WHERE source='seed'`);
+  hn_points=excluded.hn_points, users=excluded.users, discussed=excluded.discussed, tags=excluded.tags WHERE source='seed'`);
 for (const p of seed) {
-  try { upsert.run(p.slug, p.name, p.url, p.description, p.author, p.author_url, p.country, p.stars, p.hn_points,
+  try { upsert.run(p.slug, p.name, p.url, p.description, p.author, p.author_url, p.country, p.stars, p.hn_points, p.users ?? null,
     JSON.stringify(p.discussed || []), (p.tags || []).join(' '), p.added); } catch (e) { console.error('seed', p.slug, e.message); }
 }
 function reindex() {
@@ -75,7 +75,17 @@ const SYN = {
   photoshop: ['paint', 'drawing', 'image'], drawing: ['paint', 'draw'], paint: ['drawing'], books: ['book', 'reading'],
   recipe: ['recipes', 'cooking', 'food'], recipes: ['recipe', 'food'], claude: ['claude', 'code'], cursor: ['ide', 'editor'],
   ide: ['editor', 'cursor'], editor: ['ide'], browser: ['web', 'chrome'], finance: ['budget', 'money', 'interest'],
-  budget: ['finance', 'money'], money: ['finance', 'budget'], mcp: ['mcp', 'server'], skill: ['skills', 'plugin'], plugin: ['plugins', 'skill', 'hooks'],
+  budget: ['finance', 'money', 'expense'], expense: ['expenses', 'budget', 'finance'], expenses: ['expense', 'budget'],
+  note: ['notes', 'knowledge'], notes: ['note', 'knowledge'], notion: ['notes', 'knowledge', 'wiki'], obsidian: ['notes', 'markdown', 'knowledge'],
+  habit: ['habits', 'tracker'], habits: ['habit'], password: ['passwords', 'manager'], passwords: ['password'],
+  bookmark: ['bookmarks', 'later'], bookmarks: ['bookmark'], chatgpt: ['chat', 'ui', 'openai'], chat: ['chatgpt', 'ui'],
+  rag: ['documents', 'pdf'], pdf: ['documents', 'rag'], documents: ['rag'], calendly: ['scheduling', 'booking'], scheduling: ['booking', 'calendar'],
+  booking: ['scheduling'], whiteboard: ['diagram', 'canvas'], diagram: ['whiteboard', 'diagrams'], shortener: ['link', 'short'],
+  uptime: ['monitoring', 'status'], monitoring: ['uptime', 'monitor'], photos: ['photo', 'gallery'], photo: ['photos'],
+  resume: ['cv'], cv: ['resume'], invoice: ['invoices', 'billing'], invoices: ['invoice', 'billing'], scraper: ['scrape', 'crawl', 'scraping'],
+  scrape: ['scraper', 'crawl'], transcribe: ['transcription', 'speech'], transcription: ['transcribe', 'speech'],
+  recorder: ['recording', 'screen'], loom: ['screen', 'recording'], zapier: ['automation', 'workflow'], automation: ['workflow', 'automations'],
+  agentic: ['agents', 'agent', 'parallel'], figma: ['design'], kanban: ['board', 'tasks'], llm: ['model', 'models', 'local'], local: ['offline', 'local'], ollama: ['local', 'llm'], money: ['finance', 'budget'], mcp: ['mcp', 'server'], skill: ['skills', 'plugin'], plugin: ['plugins', 'skill', 'hooks'],
 };
 function terms(q) {
   const base = String(q || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/)
@@ -101,9 +111,16 @@ function search(q, limit = 10) {
   rows.forEach(r => r.rel = sc(r));
   rows.sort((a, b) => b.rel - a.rel || a.score - b.score);
   const best = rows.length ? rows[0].rel : 0;
+  // The best match must cover at least half of what the user typed, else it is a different idea.
+  const own = t.base.reduce((s, w) => s + (wt[w] || 0), 0);
+  if (best < own * 0.5) rows = [];
   rows = rows.filter(r => r.rel >= best * 0.55);
+  // Among real matches, the biggest hit comes first.
+  rows.sort((a, b) => popularity(b) - popularity(a) || b.rel - a.rel);
   return { terms: t, results: rows.slice(0, Math.min(+limit || 10, 30)).map(pub) };
 }
+// One popularity number: GitHub stars, Hacker News points (x20) and public user counts (/100).
+const popularity = r => (r.stars || 0) + 20 * (r.hn_points || 0) + (r.users || 0) / 100;
 function pub(r) {
   return { slug: r.slug, name: r.name, url: r.url, description: r.description, author: r.author, author_url: r.author_url,
     country: r.country, github_stars: r.stars, hn_points: r.hn_points, users: r.users,
@@ -359,7 +376,7 @@ const server = http.createServer(async (req, res) => {
     if (u.pathname === '/api/projects' && req.method === 'GET') {
       const tag = u.searchParams.get('tag');
       const rows = db.prepare("SELECT * FROM projects WHERE status='live' " + (tag ? "AND (' '||tags||' ') LIKE ?" : '') +
-        ' ORDER BY coalesce(hn_points,0) + coalesce(stars,0)/20 DESC').all(...(tag ? ['% ' + tag + ' %'] : []));
+        ' ORDER BY coalesce(stars,0) + 20*coalesce(hn_points,0) + coalesce(users,0)/100 DESC').all(...(tag ? ['% ' + tag + ' %'] : []));
       return sendJson(res, 200, { count: rows.length, projects: rows.map(pub) });
     }
     if (u.pathname.startsWith('/api/projects/') && req.method === 'GET') {

@@ -42,7 +42,10 @@ const mcp = body => j('/mcp', { method: 'POST', headers: { 'content-type': 'appl
   const sub = await mc({ method: 'tools/call', params: { name: 'submit_project', arguments: { name: 'x', url: 'https://example.com', description: 'y', email: 'nope' } } });
   assert(sub.isError && /real e-mail/.test(sub.content[0].text), 'submit_project validates');
   assert(/After that: Ask the user/.test(await (await fetch(B + '/api/search?q=memory&format=text')).text()), 'search text asks to list');
-  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('submit_project')); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
+  const sk = await (await fetch(B + '/skill.md')).text(); assert(sk.includes('submit_project'));
+  const hit = await (await fetch(B + '/api/search?q=' + encodeURIComponent('coding agent in the terminal'))).json();
+  assert.equal(hit.results[0].name, 'Claude Code', 'most popular match first');
+  assert.equal((await (await fetch(B + '/api/search?q=quantum+knitting+planner')).json()).results.length, 0, 'no loose matches'); assert(sk.includes('name: been-vibed') && sk.includes('localhost:' + port));
   const ins = await (await fetch(B + '/install.sh')).text(); assert(ins.includes('$HOME/.claude/skills'));
   console.log('OK');
   srv.kill(); fs.rmSync(state, { recursive: true, force: true });

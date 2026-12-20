@@ -2129,5 +2129,1725 @@
    "browser"
   ],
   "added": "2025-02-22"
+ },
+ {
+  "slug": "paseo",
+  "name": "Paseo",
+  "url": "https://github.com/getpaseo/paseo",
+  "description": "Run and orchestrate several coding agents (Claude Code, Codex) from desktop and phone. paseo.sh",
+  "author": "getpaseo",
+  "author_url": "https://github.com/getpaseo",
+  "country": null,
+  "stars": 28506,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "agent-manager",
+   "claude-code",
+   "mobile",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "orca",
+  "name": "Orca",
+  "url": "https://github.com/stablyai/orca",
+  "description": "Run a fleet of coding agents (Claude Code, Codex, Grok) in parallel on your own subscription, on desktop, mobile or remote machines. orca.dev",
+  "author": "stablyai",
+  "author_url": "https://github.com/stablyai",
+  "country": null,
+  "stars": 198760,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "agent-manager",
+   "claude-code",
+   "mobile",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "t3-code",
+  "name": "T3 Code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "description": "Control Claude Code, Codex and other coding agents from any computer or phone. A GUI for running several coding agents in parallel. t3.codes",
+  "author": "pingdotgg",
+  "author_url": "https://github.com/pingdotgg",
+  "country": null,
+  "stars": 106618,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "agent-manager",
+   "claude-code",
+   "mobile",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "claude-squad",
+  "name": "Claude Squad",
+  "url": "https://github.com/smtg-ai/claude-squad",
+  "description": "Manage multiple terminal coding agents (Claude Code, Codex, Aider) in parallel workspaces.",
+  "author": "smtg-ai",
+  "author_url": "https://github.com/smtg-ai",
+  "country": null,
+  "stars": 9005,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "agent-manager",
+   "claude-code",
+   "terminal",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "vibe-kanban",
+  "name": "Vibe Kanban",
+  "url": "https://github.com/BloopAI/vibe-kanban",
+  "description": "Kanban board that runs and reviews tasks with Claude Code, Codex and other coding agents in parallel. www.vibekanban.com",
+  "author": "BloopAI",
+  "author_url": "https://github.com/BloopAI",
+  "country": null,
+  "stars": 29063,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "agent-manager",
+   "claude-code",
+   "kanban",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "opencode",
+  "name": "OpenCode",
+  "url": "https://github.com/anomalyco/opencode",
+  "description": "Open source coding agent for the terminal, works with any model. opencode.ai",
+  "author": "anomalyco",
+  "author_url": "https://github.com/anomalyco",
+  "country": null,
+  "stars": 234792,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "terminal",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "aider",
+  "name": "Aider",
+  "url": "https://github.com/Aider-AI/aider",
+  "description": "AI pair programming in your terminal, edits code in your git repo. aider.chat",
+  "author": "Aider-AI",
+  "author_url": "https://github.com/Aider-AI",
+  "country": null,
+  "stars": 50553,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "terminal",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "cline",
+  "name": "Cline",
+  "url": "https://github.com/cline/cline",
+  "description": "Autonomous coding agent as an IDE extension (VS Code), CLI or SDK. cline.bot",
+  "author": "cline",
+  "author_url": "https://github.com/cline",
+  "country": null,
+  "stars": 72263,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "dev-tool",
+   "vscode-extension",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "continue",
+  "name": "Continue",
+  "url": "https://github.com/continuedev/continue",
+  "description": "Open source coding agent and assistant for VS Code and JetBrains. continue.dev",
+  "author": "continuedev",
+  "author_url": "https://github.com/continuedev",
+  "country": null,
+  "stars": 36703,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "dev-tool",
+   "vscode-extension",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "openhands",
+  "name": "OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "description": "Open source autonomous AI software engineer that writes code, runs commands and browses. openhands.dev",
+  "author": "OpenHands",
+  "author_url": "https://github.com/OpenHands",
+  "country": null,
+  "stars": 95957,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "goose",
+  "name": "goose",
+  "url": "https://github.com/aaif-goose/goose",
+  "description": "Open source extensible AI agent that installs, runs, edits and tests code with any LLM. goose-docs.ai",
+  "author": "aaif-goose",
+  "author_url": "https://github.com/aaif-goose",
+  "country": null,
+  "stars": 57940,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "dev-tool",
+   "terminal",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "gemini-cli",
+  "name": "Gemini CLI",
+  "url": "https://github.com/google-gemini/gemini-cli",
+  "description": "Google's open source AI coding agent for the terminal. geminicli.com",
+  "author": "google-gemini",
+  "author_url": "https://github.com/google-gemini",
+  "country": null,
+  "stars": 110141,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "terminal",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "codex-cli",
+  "name": "Codex CLI",
+  "url": "https://github.com/openai/codex",
+  "description": "OpenAI's coding agent that runs in your terminal.",
+  "author": "openai",
+  "author_url": "https://github.com/openai",
+  "country": null,
+  "stars": 139343,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "terminal",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "claude-code",
+  "name": "Claude Code",
+  "url": "https://github.com/anthropics/claude-code",
+  "description": "Anthropic's agentic coding tool and CLI for the terminal. code.claude.com/docs/en/overview",
+  "author": "anthropics",
+  "author_url": "https://github.com/anthropics",
+  "country": null,
+  "stars": 159891,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "coding-agent",
+   "terminal",
+   "claude-code",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "ccusage",
+  "name": "ccusage",
+  "url": "https://github.com/ccusage/ccusage",
+  "description": "Show Claude Code (and Codex) token usage and cost from local logs, daily, monthly and per session. ccusage.com",
+  "author": "ccusage",
+  "author_url": "https://github.com/ccusage",
+  "country": null,
+  "stars": 19992,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "usage-tracker",
+   "claude-code",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "claude-code-router",
+  "name": "Claude Code Router",
+  "url": "https://github.com/musistudio/claude-code-router",
+  "description": "Route Claude Code requests to other models and providers (OpenRouter, DeepSeek, Gemini, local). ccrdesk.top",
+  "author": "musistudio",
+  "author_url": "https://github.com/musistudio",
+  "country": null,
+  "stars": 38655,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "claude-code",
+   "dev-tool",
+   "model-router",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "awesome-claude-code",
+  "name": "Awesome Claude Code",
+  "url": "https://github.com/hesreallyhim/awesome-claude-code",
+  "description": "Curated list of Claude Code skills, hooks, slash commands, plugins and tools.",
+  "author": "hesreallyhim",
+  "author_url": "https://github.com/hesreallyhim",
+  "country": null,
+  "stars": 60435,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "claude-code",
+   "skill-pack",
+   "awesome-list",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "claude-code-ui-cloudcli",
+  "name": "Claude Code UI (CloudCLI)",
+  "url": "https://github.com/siteboon/claudecodeui",
+  "description": "Open source web and mobile UI for Claude Code, Codex and Cursor CLI sessions. cloudcli.ai",
+  "author": "siteboon",
+  "author_url": "https://github.com/siteboon",
+  "country": null,
+  "stars": 15083,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "claude-code",
+   "mobile",
+   "agent-manager",
+   "web-ui",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "opcode",
+  "name": "opcode",
+  "url": "https://github.com/winfunc/opcode",
+  "description": "Desktop GUI for Claude Code: manage sessions, custom agents, background agents and usage. opcode.sh",
+  "author": "winfunc",
+  "author_url": "https://github.com/winfunc",
+  "country": null,
+  "stars": 22504,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "claude-code",
+   "agent-manager",
+   "desktop-app",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "mem0",
+  "name": "Mem0",
+  "url": "https://github.com/mem0ai/mem0",
+  "description": "Memory layer for AI agents and apps: long-term memory that persists across sessions. mem0.ai",
+  "author": "mem0ai",
+  "author_url": "https://github.com/mem0ai",
+  "country": null,
+  "stars": 70760,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "memory",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "claude-mem",
+  "name": "claude-mem",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "description": "Persistent memory for Claude Code: captures what the agent does, compresses it and injects it into later sessions. claude-mem.ai",
+  "author": "thedotmack",
+  "author_url": "https://github.com/thedotmack",
+  "country": null,
+  "stars": 123601,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "memory",
+   "claude-code",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "letta",
+  "name": "Letta",
+  "url": "https://github.com/letta-ai/letta",
+  "description": "Platform for stateful agents with long-term memory (formerly MemGPT). docs.letta.com",
+  "author": "letta-ai",
+  "author_url": "https://github.com/letta-ai",
+  "country": null,
+  "stars": 25786,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "memory",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "graphiti",
+  "name": "Graphiti",
+  "url": "https://github.com/getzep/graphiti",
+  "description": "Real-time knowledge graphs as memory for AI agents. help.getzep.com/graphiti",
+  "author": "getzep",
+  "author_url": "https://github.com/getzep",
+  "country": null,
+  "stars": 33702,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "memory",
+   "ai-agent",
+   "knowledge-graph",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "anthropic-agent-skills",
+  "name": "Anthropic Agent Skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Anthropic's public repository of agent skills for Claude (documents, design, testing and more).",
+  "author": "anthropics",
+  "author_url": "https://github.com/anthropics",
+  "country": null,
+  "stars": 210222,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "skill-pack",
+   "claude-code",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "superpowers",
+  "name": "Superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "Agentic skills framework and development methodology for Claude Code: plan, test, review.",
+  "author": "obra",
+  "author_url": "https://github.com/obra",
+  "country": null,
+  "stars": 341309,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "skill-pack",
+   "claude-code",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "bolt-diy",
+  "name": "bolt.diy",
+  "url": "https://github.com/stackblitz-labs/bolt.diy",
+  "description": "Open source Bolt: prompt, run, edit and deploy full-stack web apps with any LLM.",
+  "author": "stackblitz-labs",
+  "author_url": "https://github.com/stackblitz-labs",
+  "country": null,
+  "stars": 20230,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "app-builder",
+   "open-source-lovable",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "dyad",
+  "name": "Dyad",
+  "url": "https://github.com/dyad-sh/dyad",
+  "description": "Local open source AI app builder, an alternative to Lovable, v0, Bolt and Replit. dyad.sh",
+  "author": "dyad-sh",
+  "author_url": "https://github.com/dyad-sh",
+  "country": null,
+  "stars": 22636,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "app-builder",
+   "open-source-lovable",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "playwright-mcp",
+  "name": "Playwright MCP",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "description": "Microsoft's MCP server that lets agents drive a browser with Playwright. www.npmjs.com/package/@playwright/mcp",
+  "author": "microsoft",
+  "author_url": "https://github.com/microsoft",
+  "country": null,
+  "stars": 41274,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "mcp",
+   "browser",
+   "browser-automation",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "mcp-reference-servers",
+  "name": "MCP reference servers",
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "description": "Official Model Context Protocol reference servers: filesystem, git, fetch and more.",
+  "author": "modelcontextprotocol",
+  "author_url": "https://github.com/modelcontextprotocol",
+  "country": null,
+  "stars": 93038,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "mcp",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "browser-use",
+  "name": "Browser Use",
+  "url": "https://github.com/browser-use/browser-use",
+  "description": "Let AI agents use websites: browser automation and infrastructure for agents. browser-use.com",
+  "author": "browser-use",
+  "author_url": "https://github.com/browser-use",
+  "country": null,
+  "stars": 123993,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "browser",
+   "browser-automation",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "open-webui",
+  "name": "Open WebUI",
+  "url": "https://github.com/open-webui/open-webui",
+  "description": "Self-hosted ChatGPT-style web interface for Ollama, OpenAI and other models. openwebui.com",
+  "author": "open-webui",
+  "author_url": "https://github.com/open-webui",
+  "country": null,
+  "stars": 161598,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "chat-ui",
+   "self-hosted",
+   "local-llm",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "librechat",
+  "name": "LibreChat",
+  "url": "https://github.com/LibreChat-AI/LibreChat",
+  "description": "Open source self-hosted ChatGPT clone with OpenAI, Claude, Gemini and local models, agents and MCP. librechat.ai",
+  "author": "LibreChat-AI",
+  "author_url": "https://github.com/LibreChat-AI",
+  "country": null,
+  "stars": 48410,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "chat-ui",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "lobehub-lobe-chat",
+  "name": "LobeHub (Lobe Chat)",
+  "url": "https://github.com/lobehub/lobehub",
+  "description": "Open source AI chat and agent workspace with many model providers. lobehub.com",
+  "author": "lobehub",
+  "author_url": "https://github.com/lobehub",
+  "country": null,
+  "stars": 86797,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "chat-ui",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "jan",
+  "name": "Jan",
+  "url": "https://github.com/janhq/jan",
+  "description": "Open source ChatGPT alternative that runs 100% offline on your computer. jan.ai",
+  "author": "janhq",
+  "author_url": "https://github.com/janhq",
+  "country": null,
+  "stars": 46777,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "chat-ui",
+   "local-llm",
+   "desktop-app",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "ollama",
+  "name": "Ollama",
+  "url": "https://github.com/ollama/ollama",
+  "description": "Run open models (Llama, Qwen, Gemma, DeepSeek) locally with one command. ollama.com",
+  "author": "ollama",
+  "author_url": "https://github.com/ollama",
+  "country": null,
+  "stars": 190868,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "local-llm",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "anythingllm",
+  "name": "AnythingLLM",
+  "url": "https://github.com/Mintplex-Labs/anything-llm",
+  "description": "Local-first app to chat with your documents and PDFs (RAG) using any LLM. anythingllm.com",
+  "author": "Mintplex-Labs",
+  "author_url": "https://github.com/Mintplex-Labs",
+  "country": null,
+  "stars": 69453,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "rag",
+   "chat-ui",
+   "local-llm",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "dify",
+  "name": "Dify",
+  "url": "https://github.com/langgenius/dify",
+  "description": "Build agentic workflows, RAG pipelines and AI apps visually; self-host or cloud. dify.ai",
+  "author": "langgenius",
+  "author_url": "https://github.com/langgenius",
+  "country": null,
+  "stars": 163408,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "rag",
+   "workflow-automation",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "n8n",
+  "name": "n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "description": "Workflow automation with AI and 400+ integrations, visual builder plus code, self-hostable (Zapier alternative). n8n.io",
+  "author": "n8n-io",
+  "author_url": "https://github.com/n8n-io",
+  "country": null,
+  "stars": 214788,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "workflow-automation",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "logseq",
+  "name": "Logseq",
+  "url": "https://github.com/logseq/logseq",
+  "description": "Privacy-first open source outliner for notes and knowledge management. logseq.com",
+  "author": "logseq",
+  "author_url": "https://github.com/logseq",
+  "country": null,
+  "stars": 45959,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "notes",
+   "knowledge-base",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "affine",
+  "name": "AFFiNE",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "description": "Open source knowledge base mixing docs, whiteboards and databases, a Notion and Miro alternative. affine.pro",
+  "author": "toeverything",
+  "author_url": "https://github.com/toeverything",
+  "country": null,
+  "stars": 83131,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "notes",
+   "knowledge-base",
+   "whiteboard",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "appflowy",
+  "name": "AppFlowy",
+  "url": "https://github.com/AppFlowy-IO/AppFlowy",
+  "description": "Open source Notion alternative: projects, wikis and tasks with AI. appflowy.com",
+  "author": "AppFlowy-IO",
+  "author_url": "https://github.com/AppFlowy-IO",
+  "country": null,
+  "stars": 80713,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "notes",
+   "knowledge-base",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "joplin",
+  "name": "Joplin",
+  "url": "https://github.com/laurent22/joplin",
+  "description": "Privacy-focused open source note taking app with sync on desktop and mobile. joplinapp.org",
+  "author": "laurent22",
+  "author_url": "https://github.com/laurent22",
+  "country": null,
+  "stars": 57728,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "notes",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "super-productivity",
+  "name": "Super Productivity",
+  "url": "https://github.com/super-productivity/super-productivity",
+  "description": "Open source to-do (todo) list for tasks, time tracker and daily planner, offline-first. super-productivity.com",
+  "author": "super-productivity",
+  "author_url": "https://github.com/super-productivity",
+  "country": null,
+  "stars": 24812,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "todo",
+   "productivity",
+   "time-tracker",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "habitica",
+  "name": "Habitica",
+  "url": "https://github.com/HabitRPG/habitica",
+  "description": "Habit tracker that treats your goals like a role-playing game. habitica.com",
+  "author": "HabitRPG",
+  "author_url": "https://github.com/HabitRPG",
+  "country": null,
+  "stars": 14386,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "habit-tracker",
+   "todo",
+   "game",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "loop-habit-tracker",
+  "name": "Loop Habit Tracker",
+  "url": "https://github.com/iSoron/uhabits",
+  "description": "Open source mobile app for building long-term habits.",
+  "author": "iSoron",
+  "author_url": "https://github.com/iSoron",
+  "country": null,
+  "stars": 10539,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "habit-tracker",
+   "mobile",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "actual-budget",
+  "name": "Actual Budget",
+  "url": "https://github.com/actualbudget/actual",
+  "description": "Local-first open source personal finance and budgeting app. actualbudget.org",
+  "author": "actualbudget",
+  "author_url": "https://github.com/actualbudget",
+  "country": null,
+  "stars": 30959,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "finance",
+   "budget",
+   "expense-tracker",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "firefly-iii",
+  "name": "Firefly III",
+  "url": "https://github.com/firefly-iii/firefly-iii",
+  "description": "Self-hosted personal finance manager: expenses, budgets, accounts. firefly-iii.org",
+  "author": "firefly-iii",
+  "author_url": "https://github.com/firefly-iii",
+  "country": null,
+  "stars": 25534,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "finance",
+   "budget",
+   "expense-tracker",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "bitwarden",
+  "name": "Bitwarden",
+  "url": "https://github.com/bitwarden/clients",
+  "description": "Open source password manager: web, browser extension, desktop and CLI. bitwarden.com",
+  "author": "bitwarden",
+  "author_url": "https://github.com/bitwarden",
+  "country": null,
+  "stars": 14483,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "password-manager",
+   "security",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "dub",
+  "name": "Dub",
+  "url": "https://github.com/dubinc/dub.link",
+  "description": "Open source link shortener and link attribution platform. dub.link",
+  "author": "dubinc",
+  "author_url": "https://github.com/dubinc",
+  "country": null,
+  "stars": 25334,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "link-shortener",
+   "analytics",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "excalidraw",
+  "name": "Excalidraw",
+  "url": "https://github.com/excalidraw/excalidraw",
+  "description": "Virtual whiteboard for hand-drawn style diagrams. excalidraw.com",
+  "author": "excalidraw",
+  "author_url": "https://github.com/excalidraw",
+  "country": null,
+  "stars": 137731,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "whiteboard",
+   "diagram",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "tldraw",
+  "name": "tldraw",
+  "url": "https://github.com/tldraw/tldraw",
+  "description": "Infinite canvas whiteboard and SDK for React. tldraw.dev",
+  "author": "tldraw",
+  "author_url": "https://github.com/tldraw",
+  "country": null,
+  "stars": 51911,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "whiteboard",
+   "diagram",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "plausible-analytics",
+  "name": "Plausible Analytics",
+  "url": "https://github.com/plausible/analytics",
+  "description": "Open source privacy-first, cookie-free Google Analytics alternative. plausible.io",
+  "author": "plausible",
+  "author_url": "https://github.com/plausible",
+  "country": null,
+  "stars": 30182,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "analytics",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "umami",
+  "name": "Umami",
+  "url": "https://github.com/umami-software/umami",
+  "description": "Open source privacy-first web analytics, Google Analytics alternative. umami.is",
+  "author": "umami-software",
+  "author_url": "https://github.com/umami-software",
+  "country": null,
+  "stars": 40913,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "analytics",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "url": "https://github.com/louislam/uptime-kuma",
+  "description": "Self-hosted uptime monitoring with status pages and alerts. uptime.kuma.pet",
+  "author": "louislam",
+  "author_url": "https://github.com/louislam",
+  "country": null,
+  "stars": 95758,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "monitoring",
+   "uptime",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "immich",
+  "name": "Immich",
+  "url": "https://github.com/immich-app/immich",
+  "description": "Self-hosted photo and video backup, a Google Photos alternative. immich.app",
+  "author": "immich-app",
+  "author_url": "https://github.com/immich-app",
+  "country": null,
+  "stars": 122928,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "photos",
+   "self-hosted",
+   "media",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "mealie",
+  "name": "Mealie",
+  "url": "https://github.com/mealie-recipes/mealie",
+  "description": "Self-hosted recipe manager and meal planner. docs.mealie.io",
+  "author": "mealie-recipes",
+  "author_url": "https://github.com/mealie-recipes",
+  "country": null,
+  "stars": 14220,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "recipes",
+   "meal-planner",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "karakeep",
+  "name": "Karakeep",
+  "url": "https://github.com/karakeep-app/karakeep",
+  "description": "Self-hosted bookmark-everything app with AI tagging and full text search (formerly Hoarder). karakeep.com",
+  "author": "karakeep-app",
+  "author_url": "https://github.com/karakeep-app",
+  "country": null,
+  "stars": 31334,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "bookmarks",
+   "read-later",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "linkwarden",
+  "name": "Linkwarden",
+  "url": "https://github.com/linkwarden/linkwarden",
+  "description": "Self-hosted collaborative bookmark manager that preserves pages. linkwarden.app",
+  "author": "linkwarden",
+  "author_url": "https://github.com/linkwarden",
+  "country": null,
+  "stars": 20737,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "bookmarks",
+   "read-later",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "ghostty",
+  "name": "Ghostty",
+  "url": "https://github.com/ghostty-org/ghostty",
+  "description": "Fast, native, GPU-accelerated terminal emulator. ghostty.org",
+  "author": "ghostty-org",
+  "author_url": "https://github.com/ghostty-org",
+  "country": null,
+  "stars": 65339,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "terminal",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "cap",
+  "name": "Cap",
+  "url": "https://github.com/CapSoftware/Cap",
+  "description": "Open source Loom alternative for shareable screen recordings. cap.so",
+  "author": "CapSoftware",
+  "author_url": "https://github.com/CapSoftware",
+  "country": null,
+  "stars": 26882,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "screen-recorder",
+   "media",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "whisper",
+  "name": "Whisper",
+  "url": "https://github.com/openai/whisper",
+  "description": "OpenAI's open speech recognition model to transcribe audio and video into text and subtitles.",
+  "author": "openai",
+  "author_url": "https://github.com/openai",
+  "country": null,
+  "stars": 115211,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "transcription",
+   "speech-to-text",
+   "media",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "inbox-zero",
+  "name": "Inbox Zero",
+  "url": "https://github.com/elie222/inbox-zero",
+  "description": "Open source AI email assistant that sorts, replies and cleans your inbox. getinboxzero.com",
+  "author": "elie222",
+  "author_url": "https://github.com/elie222",
+  "country": null,
+  "stars": 13422,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "email",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "reactive-resume",
+  "name": "Reactive Resume",
+  "url": "https://github.com/reactive-resume/reactive-resume",
+  "description": "Free open source resume / CV builder. rxresu.me",
+  "author": "reactive-resume",
+  "author_url": "https://github.com/reactive-resume",
+  "country": null,
+  "stars": 46742,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "resume",
+   "cv",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "cal-com",
+  "name": "Cal.com",
+  "url": "https://github.com/calcom/cal.diy",
+  "description": "Open source scheduling and booking, a Calendly alternative. cal.diy",
+  "author": "calcom",
+  "author_url": "https://github.com/calcom",
+  "country": null,
+  "stars": 50977,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "scheduling",
+   "calendar",
+   "booking",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "firecrawl",
+  "name": "Firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Turn websites into LLM-ready data: crawl, scrape and search API for agents. firecrawl.dev",
+  "author": "firecrawl",
+  "author_url": "https://github.com/firecrawl",
+  "country": null,
+  "stars": 222333,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "scraper",
+   "web-scraping",
+   "ai-agent",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "2048",
+  "name": "2048",
+  "url": "https://github.com/gabrielecirulli/2048",
+  "description": "The original 2048 sliding tile puzzle game. play2048.co",
+  "author": "gabrielecirulli",
+  "author_url": "https://github.com/gabrielecirulli",
+  "country": null,
+  "stars": 13538,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "game",
+   "browser",
+   "puzzle",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "build-your-own-x",
+  "name": "Build your own X",
+  "url": "https://github.com/codecrafters-io/build-your-own-x",
+  "description": "Guides to recreate technologies from scratch: Git, Redis, databases, interpreters. codecrafters.io",
+  "author": "codecrafters-io",
+  "author_url": "https://github.com/codecrafters-io",
+  "country": null,
+  "stars": 570184,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "learning",
+   "tutorial",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "happy",
+  "name": "Happy",
+  "url": "https://github.com/slopus/happy",
+  "description": "Open source mobile app to run and watch Claude Code and Codex from your phone. happy.engineering",
+  "author": "slopus",
+  "author_url": "https://github.com/slopus",
+  "country": null,
+  "stars": 25148,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "mobile",
+   "claude-code",
+   "agent-manager",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "comfyui",
+  "name": "ComfyUI",
+  "url": "https://github.com/Comfy-Org/ComfyUI",
+  "description": "Node-based GUI and backend for image and video generation with diffusion models. www.comfy.org",
+  "author": "Comfy-Org",
+  "author_url": "https://github.com/Comfy-Org",
+  "country": null,
+  "stars": 152207,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "image-generation",
+   "media",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "zed",
+  "name": "Zed",
+  "url": "https://github.com/zed-industries/zed",
+  "description": "High-performance multiplayer code editor with AI agents. zed.dev",
+  "author": "zed-industries",
+  "author_url": "https://github.com/zed-industries",
+  "country": null,
+  "stars": 97318,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "code-editor",
+   "dev-tool",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "supabase",
+  "name": "Supabase",
+  "url": "https://github.com/supabase/supabase",
+  "description": "Postgres platform with database, auth, storage and APIs, a Firebase alternative. supabase.com",
+  "author": "supabase",
+  "author_url": "https://github.com/supabase",
+  "country": null,
+  "stars": 116240,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "backend",
+   "database",
+   "auth",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "coolify",
+  "name": "Coolify",
+  "url": "https://github.com/coollabsio/coolify",
+  "description": "Self-hostable PaaS, a Vercel, Heroku and Netlify alternative. coolify.io",
+  "author": "coollabsio",
+  "author_url": "https://github.com/coollabsio",
+  "country": null,
+  "stars": 68502,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "deploy",
+   "hosting",
+   "self-hosted",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "invoice-ninja",
+  "name": "Invoice Ninja",
+  "url": "https://github.com/invoiceninja/invoiceninja",
+  "description": "Invoices, quotes, payments and time tracking for freelancers and small businesses. invoiceninja.com",
+  "author": "invoiceninja",
+  "author_url": "https://github.com/invoiceninja",
+  "country": null,
+  "stars": 10761,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "invoice",
+   "billing",
+   "finance",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "formbricks",
+  "name": "Formbricks",
+  "url": "https://github.com/formbricks/formbricks",
+  "description": "Open source surveys and forms, a Typeform and Qualtrics alternative. formbricks.com",
+  "author": "formbricks",
+  "author_url": "https://github.com/formbricks",
+  "country": null,
+  "stars": 13423,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "forms",
+   "survey",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "penpot",
+  "name": "Penpot",
+  "url": "https://github.com/penpot/penpot",
+  "description": "Open source design and prototyping platform, a Figma alternative. penpot.app",
+  "author": "penpot",
+  "author_url": "https://github.com/penpot",
+  "country": null,
+  "stars": 63650,
+  "hn_points": null,
+  "users": null,
+  "discussed": [],
+  "tags": [
+   "design",
+   "figma",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "cursor",
+  "name": "Cursor",
+  "url": "https://cursor.com",
+  "description": "AI code editor (VS Code fork) with agents, tab completion and chat.",
+  "author": "Anysphere",
+  "author_url": "https://cursor.com",
+  "country": null,
+  "stars": null,
+  "hn_points": 613,
+  "users": null,
+  "discussed": [
+   {
+    "label": "\"Cursor 1.0\" on HN, 2025-06-04",
+    "url": "https://news.ycombinator.com/item?id=44185256"
+   }
+  ],
+  "tags": [
+   "code-editor",
+   "coding-agent",
+   "dev-tool",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "lovable",
+  "name": "Lovable",
+  "url": "https://lovable.dev",
+  "description": "Build full-stack web apps from a prompt, with hosting.",
+  "author": "Lovable",
+  "author_url": "https://lovable.dev",
+  "country": null,
+  "stars": null,
+  "hn_points": null,
+  "users": 8000000,
+  "discussed": [
+   {
+    "label": "TechCrunch, 2025-11-10: nearing 8 million users",
+    "url": "https://techcrunch.com/2025/11/10/lovable-says-its-nearing-8-million-users-as-the-year-old-ai-coding-startup-eyes-more-corporate-employees"
+   }
+  ],
+  "tags": [
+   "app-builder",
+   "lovable",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "bolt-new",
+  "name": "Bolt.new",
+  "url": "https://bolt.new",
+  "description": "Prompt, run, edit and deploy full-stack web apps in the browser, by StackBlitz.",
+  "author": "StackBlitz",
+  "author_url": "https://stackblitz.com",
+  "country": null,
+  "stars": null,
+  "hn_points": 61,
+  "users": null,
+  "discussed": [
+   {
+    "label": "Show HN, 2024-10-14",
+    "url": "https://news.ycombinator.com/item?id=41840323"
+   }
+  ],
+  "tags": [
+   "app-builder",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "v0",
+  "name": "v0",
+  "url": "https://v0.app",
+  "description": "Vercel's AI app and UI builder: generate React and Next.js apps from prompts.",
+  "author": "Vercel",
+  "author_url": "https://vercel.com",
+  "country": null,
+  "stars": null,
+  "hn_points": 69,
+  "users": null,
+  "discussed": [
+   {
+    "label": "HN, 2023-09-14",
+    "url": "https://news.ycombinator.com/item?id=37510699"
+   }
+  ],
+  "tags": [
+   "app-builder",
+   "ui-generator",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "replit",
+  "name": "Replit",
+  "url": "https://replit.com",
+  "description": "Browser IDE with an AI agent that builds and deploys apps from a prompt.",
+  "author": "Replit",
+  "author_url": "https://replit.com",
+  "country": null,
+  "stars": null,
+  "hn_points": 372,
+  "users": null,
+  "discussed": [
+   {
+    "label": "\"Replit Mobile App\" on HN, 2022-10-19",
+    "url": "https://news.ycombinator.com/item?id=33263432"
+   }
+  ],
+  "tags": [
+   "app-builder",
+   "code-editor",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "obsidian",
+  "name": "Obsidian",
+  "url": "https://obsidian.md",
+  "description": "Personal knowledge base and note taking app on local Markdown files.",
+  "author": "Obsidian",
+  "author_url": "https://obsidian.md",
+  "country": null,
+  "stars": null,
+  "hn_points": 1329,
+  "users": null,
+  "discussed": [
+   {
+    "label": "\"Obsidian 1.0\" on HN, 2022-10-13",
+    "url": "https://news.ycombinator.com/item?id=33190433"
+   }
+  ],
+  "tags": [
+   "notes",
+   "knowledge-base",
+   "markdown",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "notion",
+  "name": "Notion",
+  "url": "https://www.notion.so",
+  "description": "All-in-one workspace for notes, tasks, wikis and databases.",
+  "author": "Notion Labs",
+  "author_url": "https://www.notion.so",
+  "country": null,
+  "stars": null,
+  "hn_points": 1044,
+  "users": null,
+  "discussed": [
+   {
+    "label": "\"Notion for everyone\" on HN, 2020-05-19",
+    "url": "https://news.ycombinator.com/item?id=23236786"
+   }
+  ],
+  "tags": [
+   "notes",
+   "knowledge-base",
+   "todo",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "linear",
+  "name": "Linear",
+  "url": "https://linear.app",
+  "description": "Fast issue tracker and project planning for software teams.",
+  "author": "Linear",
+  "author_url": "https://linear.app",
+  "country": null,
+  "stars": null,
+  "hn_points": 491,
+  "users": null,
+  "discussed": [
+   {
+    "label": "HN, 2020-06-30",
+    "url": "https://news.ycombinator.com/item?id=23693029"
+   }
+  ],
+  "tags": [
+   "issue-tracker",
+   "project-management",
+   "kanban",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "warp",
+  "name": "Warp",
+  "url": "https://www.warp.dev",
+  "description": "Rust-based terminal with AI agents built in.",
+  "author": "Warp",
+  "author_url": "https://www.warp.dev",
+  "country": null,
+  "stars": null,
+  "hn_points": 946,
+  "users": null,
+  "discussed": [
+   {
+    "label": "Show HN, 2022-04-05",
+    "url": "https://news.ycombinator.com/item?id=30921231"
+   }
+  ],
+  "tags": [
+   "terminal",
+   "coding-agent",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "slug": "windsurf",
+  "name": "Windsurf",
+  "url": "https://windsurf.com",
+  "description": "AI code editor with an agent (Cascade).",
+  "author": "Windsurf",
+  "author_url": "https://windsurf.com",
+  "country": null,
+  "stars": null,
+  "hn_points": 190,
+  "users": null,
+  "discussed": [
+   {
+    "label": "HN, 2025-05-15",
+    "url": "https://news.ycombinator.com/item?id=43998049"
+   }
+  ],
+  "tags": [
+   "code-editor",
+   "coding-agent",
+   "product",
+   "hit"
+  ],
+  "added": "2026-12-20"
  }
 ]
